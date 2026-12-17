@@ -88,7 +88,8 @@ areas = load_dataset("taza-ae/dubai-net-rental-yields", "areas", split="train")
 npm install makani      # or: pip install makani
 ```
 
-The data sets are also on [Hugging Face](https://huggingface.co/taza-ae) and [Kaggle](https://www.kaggle.com/tazaae);
+The data sets are also on [Hugging Face](https://huggingface.co/taza-ae) and [Kaggle](https://www.kaggle.com/tazaae), and have
+DOIs on Zenodo, given in each README;
 the Makani converter is on [npm](https://www.npmjs.com/package/makani) and [PyPI](https://pypi.org/project/makani/),
 with a [demo in the browser](https://taza-ae.github.io/makani/).
 
