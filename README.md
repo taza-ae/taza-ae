@@ -7,29 +7,51 @@ about the city. The map reads the sales and rental contracts registered with the
 building by building, what homes sold for, what they rent for and what they yield. What we build and clean on the way,
 we publish here.
 
-**[Open the map](https://taza.ae/)** · [How we count](https://taza.ae/research/) · [Areas and buildings](https://taza.ae/dubai/) · [Study: net rental yields](https://taza.ae/research/dubai-net-yields-2026/) · [Hugging Face](https://huggingface.co/taza-ae) · [Kaggle](https://www.kaggle.com/tazaae)
+**[Open the map](https://taza.ae/)** · [Open data](https://taza.ae/open-data/) · [How we count](https://taza.ae/research/) · [Areas and buildings](https://taza.ae/dubai/) · [Study: net rental yields](https://taza.ae/research/dubai-net-yields-2026/) · [Hugging Face](https://huggingface.co/taza-ae) · [Kaggle](https://www.kaggle.com/tazaae)
+
+### Open one in the browser
 
 <table>
   <tr>
-    <td width="33%" valign="top"><a href="https://github.com/taza-ae/dubai-coastline"><img src="https://github.com/taza-ae/dubai-coastline/raw/main/img/palm-jumeirah.gif" alt="Palm Jumeirah appearing from the sea year by year" width="100%"></a><br><sub><a href="https://github.com/taza-ae/dubai-coastline">The shoreline, year by year</a></sub></td>
-    <td width="33%" valign="top"><a href="https://github.com/taza-ae/dubai-metro"><img src="https://github.com/taza-ae/dubai-metro/raw/main/img/network-2009-2029.gif" alt="The Dubai Metro and Tram network growing station by station" width="100%"></a><br><sub><a href="https://github.com/taza-ae/dubai-metro">The metro as it opened</a></sub></td>
-    <td width="33%" valign="top"><a href="https://github.com/taza-ae/dubai-growth"><img src="https://github.com/taza-ae/dubai-growth/raw/main/img/growth.webp" alt="Animated dot map: communities of Dubai growing year by year" width="100%"></a><br><sub><a href="https://github.com/taza-ae/dubai-growth">Where the city grew</a></sub></td>
+    <td width="33%" valign="top"><a href="https://huggingface.co/spaces/taza-ae/dubai-coastline-through-time"><img src="https://github.com/taza-ae/taza-demos/raw/main/img/coastline.webp" alt="Animation: new land appears off the coast of Dubai year by year" width="100%"></a><br><b><a href="https://huggingface.co/spaces/taza-ae/dubai-coastline-through-time">The coast through time</a></b><br><sub>Move the year from 1984 to today and watch the islands rise. <a href="https://github.com/taza-ae/dubai-coastline">Data and code</a></sub></td>
+    <td width="33%" valign="top"><a href="https://huggingface.co/spaces/taza-ae/dubai-metro-timeline"><img src="https://github.com/taza-ae/taza-demos/raw/main/img/metro.webp" alt="The map of the Dubai Metro and Tram growing by year" width="100%"></a><br><b><a href="https://huggingface.co/spaces/taza-ae/dubai-metro-timeline">The metro as it grew</a></b><br><sub>Every line and station from 2009 to the planned Blue Line. <a href="https://github.com/taza-ae/dubai-metro">Data and code</a></sub></td>
+    <td width="33%" valign="top"><a href="https://huggingface.co/spaces/taza-ae/makani-finder"><img src="https://github.com/taza-ae/taza-demos/raw/main/img/makani.webp" alt="The Makani finder: a number and its place on the map" width="100%"></a><br><b><a href="https://huggingface.co/spaces/taza-ae/makani-finder">Makani finder</a></b><br><sub>Type the number from the plate by the door, get the place on the map. <a href="https://github.com/taza-ae/makani">Data and code</a></sub></td>
+  </tr>
+  <tr>
+    <td width="33%" valign="top"><a href="https://taza-ae.github.io/buying-in-dubai-compared/"><img src="https://github.com/taza-ae/buying-in-dubai-compared/raw/main/img/cover.webp" alt="Buying a home in Dubai, compared: the cover with nine model houses and their stacks of coins" width="100%"></a><br><b><a href="https://taza-ae.github.io/buying-in-dubai-compared/">Buying costs, compared</a></b><br><sub>Taxes and fees on the same home in Dubai and eight other places. <a href="https://github.com/taza-ae/buying-in-dubai-compared">Data and code</a></sub></td>
+    <td width="33%" valign="top"><a href="https://taza-ae.github.io/dubai-rent-and-salary/"><img src="https://github.com/taza-ae/dubai-rent-and-salary/raw/main/img/cover.webp" alt="What a salary rents in Dubai: the cover" width="100%"></a><br><b><a href="https://taza-ae.github.io/dubai-rent-and-salary/">What a salary rents</a></b><br><sub>Set a monthly pay and see how much of the market it covers. <a href="https://github.com/taza-ae/dubai-rent-and-salary">Data and code</a></sub></td>
+    <td width="33%" valign="top"><a href="https://taza-ae.github.io/dubai-sunlight/"><img src="https://github.com/taza-ae/dubai-sunlight/raw/main/img/cover.webp" alt="Sun on a Dubai home: the cover with a sunlit model room" width="100%"></a><br><b><a href="https://taza-ae.github.io/dubai-sunlight/">Sun compass</a></b><br><sub>Turn the home, pick a month, see which rooms get the sun. <a href="https://github.com/taza-ae/dubai-sunlight">Data and code</a></sub></td>
   </tr>
 </table>
 
-## Open data and tools
-
-### Homes and money
+### Prices and rents
 
 - **[dubai-net-rental-yields](https://github.com/taza-ae/dubai-net-rental-yields)**: rental yield of apartments by area, before and after the building service charge
+- **[dubai-rent-and-salary](https://github.com/taza-ae/dubai-rent-and-salary)**: city rents of new flat leases by bedrooms, set against a monthly pay · [calculator](https://taza-ae.github.io/dubai-rent-and-salary/)
+- **[dubai-service-charges-vs-rents](https://github.com/taza-ae/dubai-service-charges-vs-rents)**: how the two moved in the same apartment buildings, city lines from every base year · [live page](https://taza-ae.github.io/dubai-service-charges-vs-rents/)
+- **[dubai-golden-visa-line](https://github.com/taza-ae/dubai-golden-visa-line)**: registered home sales just above and just below the Golden Visa threshold, year by year · [live page](https://taza-ae.github.io/dubai-golden-visa-line/)
+- **[dubai-homes-pipeline](https://github.com/taza-ae/dubai-homes-pipeline)**: homes due and homes finished by year, city totals from the projects register · [live page](https://taza-ae.github.io/dubai-homes-pipeline/)
+- **[dubai-official-indices](https://github.com/taza-ae/dubai-official-indices)**: the published home price and rent indices in one tidy table · [live page](https://taza-ae.github.io/dubai-official-indices/)
+
+### What a home costs
+
+- **[buying-in-dubai-compared](https://github.com/taza-ae/buying-in-dubai-compared)**: taxes and fees to buy, hold, let and sell in Dubai and eight other places · [calculator](https://taza-ae.github.io/buying-in-dubai-compared/)
+- **[dubai-move-in-costs](https://github.com/taza-ae/dubai-move-in-costs)**: what a tenant pays before the keys, what comes back and when · [calculator](https://taza-ae.github.io/dubai-move-in-costs/)
 - **[dubai-home-running-costs](https://github.com/taza-ae/dubai-home-running-costs)**: DEWA tariffs, the housing and sewerage fees, Salik and parking as data, with Python and JavaScript libraries
 - **[uae-fuel-prices](https://github.com/taza-ae/uae-fuel-prices)**: petrol and diesel prices for every month since August 2015, each with its source
 
 ### The city on a map
 
-- **[dubai-coastline](https://github.com/taza-ae/dubai-coastline)**: the shoreline year by year since 1984 and the land each island added
-- **[dubai-metro](https://github.com/taza-ae/dubai-metro)**: lines and stations as GeoJSON, every station name with its dates, monthly trips per station
+- **[dubai-coastline](https://github.com/taza-ae/dubai-coastline)**: the shoreline year by year since 1984 and the land each island added · [live map](https://huggingface.co/spaces/taza-ae/dubai-coastline-through-time)
+- **[dubai-metro](https://github.com/taza-ae/dubai-metro)**: lines and stations as GeoJSON, every station name with its dates, monthly trips per station · [live map](https://huggingface.co/spaces/taza-ae/dubai-metro-timeline)
+- **[dubai-islands](https://github.com/taza-ae/dubai-islands)**: man-made islands and reclaimed shores: dates, area and outlines measured from satellite pictures · [live page](https://taza-ae.github.io/dubai-islands/)
+- **[dubai-from-space](https://github.com/taza-ae/dubai-from-space)**: green and built-up area of the city by year, from satellite data · [live page](https://taza-ae.github.io/dubai-from-space/)
 - **[dubai-growth](https://github.com/taza-ae/dubai-growth)**: residents and building permits of every community, year by year
+
+### Climate and sun
+
+- **[dubai-climate](https://github.com/taza-ae/dubai-climate)**: balcony evenings, hot nights and humidity by month since 1940 · [live page](https://taza-ae.github.io/dubai-climate/)
+- **[dubai-sunlight](https://github.com/taza-ae/dubai-sunlight)**: hours and strength of sun on each side of a home, month by month · [sun compass](https://taza-ae.github.io/dubai-sunlight/)
 
 ### Names, codes and registers
 
@@ -47,7 +69,10 @@ we publish here.
 
 ### Tools
 
-- **[makani](https://github.com/taza-ae/makani)**: Dubai Makani numbers to coordinates and back, offline, for JavaScript and Python
+- **[makani](https://github.com/taza-ae/makani)**: Dubai Makani numbers to coordinates and back, offline, for JavaScript and Python · [live map](https://huggingface.co/spaces/taza-ae/makani-finder)
+- **[dubai-property-skills](https://github.com/taza-ae/dubai-property-skills)**: agent skills that work out fees, mortgages and rent rises from cited rules
+- **[dubai-rent-cheques](https://github.com/taza-ae/dubai-rent-cheques)**: payment dates and amounts, with each amount in English and Arabic words, for Python and JavaScript · [calculator](https://taza-ae.github.io/dubai-rent-cheques/)
+- **[taza-demos](https://github.com/taza-ae/taza-demos)**: Makani finder, the coastline through time and the metro as it grew
 
 Every table comes with its source, its method and its licence. Wrong figures get corrected: open an issue in the repository.
 
