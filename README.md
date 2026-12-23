@@ -2,12 +2,12 @@
   <a href="https://taza.ae/"><img src="img/header.png" alt="Taza: open data and maps of Dubai. Homes, metro, coast and population, ready to load, free to use with credit." width="100%"></a>
 </p>
 
-[Taza](https://taza.ae/) is a Dubai company that makes a free map of Dubai homes and publishes open data and tools
+[Taza](https://taza.ae/?utm_source=github&utm_medium=referral&utm_campaign=taza-ae&utm_content=readme) is a Dubai company that makes a free map of Dubai homes and publishes open data and tools
 about the city. The map reads the sales and rental contracts registered with the Dubai Land Department and shows,
 building by building, what homes sold for, what they rent for and what they yield. What we build and clean on the way,
 we publish here.
 
-**[Open the map](https://taza.ae/)** · [Open data](https://taza.ae/open-data/) · [How we count](https://taza.ae/research/) · [Areas and buildings](https://taza.ae/dubai/) · [Study: net rental yields](https://taza.ae/research/dubai-net-yields-2026/) · [Hugging Face](https://huggingface.co/taza-ae) · [Kaggle](https://www.kaggle.com/tazaae)
+**[Open the map](https://taza.ae/?utm_source=github&utm_medium=referral&utm_campaign=taza-ae&utm_content=readme)** · [Open data](https://taza.ae/open-data/?utm_source=github&utm_medium=referral&utm_campaign=taza-ae&utm_content=readme) · [How we count](https://taza.ae/research/?utm_source=github&utm_medium=referral&utm_campaign=taza-ae&utm_content=readme) · [Areas and buildings](https://taza.ae/dubai/?utm_source=github&utm_medium=referral&utm_campaign=taza-ae&utm_content=readme) · [Study: net rental yields](https://taza.ae/research/dubai-net-yields-2026/?utm_source=github&utm_medium=referral&utm_campaign=taza-ae&utm_content=readme) · [Hugging Face](https://huggingface.co/taza-ae) · [Kaggle](https://www.kaggle.com/tazaae)
 
 ### Open one in the browser
 
@@ -101,7 +101,7 @@ after it, building by building, from three open registers of the Dubai Land Depa
 rental contracts and the service-charge register.
 
 "After the service charge" deducts that charge only; vacancy, fees and repairs are not deducted. The current figures,
-their period and their sources are on the [study page](https://taza.ae/research/dubai-net-yields-2026/) and in the
+their period and their sources are on the [study page](https://taza.ae/research/dubai-net-yields-2026/?utm_source=github&utm_medium=referral&utm_campaign=taza-ae&utm_content=readme) and in the
 [tables](https://github.com/taza-ae/dubai-net-rental-yields); the rules are in the
 [method](https://github.com/taza-ae/dubai-net-rental-yields/blob/main/METHOD.md).
 
@@ -113,13 +113,13 @@ their period and their sources are on the [study page](https://taza.ae/research/
 - **Too few deals, no figure.** A price stands on five or more sales and a rent on five or more contracts; below the thresholds a figure is not shown, or is marked as thin.
 - **Nothing is paid for.** No developer, agent or owner can change a figure, a verdict or the order of a list.
 
-The main rules, with their thresholds, are on [How we count](https://taza.ae/research/).
+The main rules, with their thresholds, are on [How we count](https://taza.ae/research/?utm_source=github&utm_medium=referral&utm_campaign=taza-ae&utm_content=readme).
 
 ## What is open and what is not
 
 - **Open here:** area and city tables, shapes, code lists and libraries, free to reuse with credit. Each repository names its licence: CC BY 4.0 or the Dubai Open Data Licence for data, MIT for code.
-- **On the site:** the figures of each building, free to read on its page on [taza.ae](https://taza.ae/).
-  The site is made for people; collecting it by script is not allowed by its [terms](https://taza.ae/terms/).
+- **On the site:** the figures of each building, free to read on its page on [taza.ae](https://taza.ae/?utm_source=github&utm_medium=referral&utm_campaign=taza-ae&utm_content=readme).
+  The site is made for people; collecting it by script is not allowed by its [terms](https://taza.ae/terms/?utm_source=github&utm_medium=referral&utm_campaign=taza-ae&utm_content=readme).
 - **The records themselves:** published by the Dubai Land Department on the [Dubai Data portal](https://data.dubai/). Take them from the publisher.
 
 ## How to credit
