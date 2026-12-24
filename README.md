@@ -43,13 +43,14 @@ Tap a theme to open its list. Every table comes with its source, its method and 
 </details>
 
 <details>
-<summary><b>What a home costs</b> · 5</summary>
+<summary><b>What a home costs</b> · 6</summary>
 
 - **[buying-in-dubai-compared](https://github.com/taza-ae/buying-in-dubai-compared)**: taxes and fees to buy, hold, let and sell in Dubai and eight other places · [calculator](https://taza-ae.github.io/buying-in-dubai-compared/)
 - **[uae-eibor](https://github.com/taza-ae/uae-eibor)**: the UAE Base Rate and EIBOR as tables, and what a rate move does to a monthly payment · [calculator](https://taza-ae.github.io/uae-eibor/)
 - **[dubai-move-in-costs](https://github.com/taza-ae/dubai-move-in-costs)**: what a tenant pays before the keys, what comes back and when · [calculator](https://taza-ae.github.io/dubai-move-in-costs/)
 - **[dubai-home-running-costs](https://github.com/taza-ae/dubai-home-running-costs)**: DEWA tariffs, the housing and sewerage fees, Salik and parking as data, with Python and JavaScript libraries
 - **[uae-utility-tariffs](https://github.com/taza-ae/uae-utility-tariffs)**: electricity and water rates of the seven emirates side by side, with a bill function for Python and JavaScript
+- **[dubai-cooling-costs](https://github.com/taza-ae/dubai-cooling-costs)**: what the heat adds to a home's electricity bill, month by month, as an open model · [calculator](https://taza-ae.github.io/dubai-cooling-costs/)
 
 </details>
 
@@ -75,11 +76,12 @@ Tap a theme to open its list. Every table comes with its source, its method and 
 </details>
 
 <details>
-<summary><b>The city on a map</b> · 3</summary>
+<summary><b>The city on a map</b> · 4</summary>
 
 - **[dubai-metro](https://github.com/taza-ae/dubai-metro)**: lines and stations as GeoJSON, every station name with its dates, monthly trips per station · [live map](https://huggingface.co/spaces/taza-ae/dubai-metro-timeline)
 - **[dubai-growth](https://github.com/taza-ae/dubai-growth)**: residents and building permits of every community, year by year
 - **[taza-demos](https://github.com/taza-ae/taza-demos)**: Makani finder, the coastline through time and the metro as it grew
+- **[arabic-map-labels-lab](https://github.com/taza-ae/arabic-map-labels-lab)**: a test stand that shows how five web map libraries draw Arabic place names, and how to fix what breaks · [open the stand](https://taza-ae.github.io/arabic-map-labels-lab/)
 
 </details>
 
@@ -105,7 +107,7 @@ Tap a theme to open its list. Every table comes with its source, its method and 
 </details>
 
 <details>
-<summary><b>Rules and words</b> · 6</summary>
+<summary><b>Rules and words</b> · 8</summary>
 
 - **[dubai-property-rules](https://github.com/taza-ae/dubai-property-rules)**: purchase fees, mortgage caps, rent increases, Ejari and the Golden Visa as data, each with its official source
 - **[gulf-property-rules](https://github.com/taza-ae/gulf-property-rules)**: ownership, fees, residence and home loans in six countries side by side, each with its official source · [live page](https://taza-ae.github.io/gulf-property-rules/)
@@ -113,6 +115,8 @@ Tap a theme to open its list. Every table comes with its source, its method and 
 - **[dubai-property-law-timeline](https://github.com/taza-ae/dubai-property-law-timeline)**: property laws, decrees and resolutions since 2006, with what each one changed
 - **[dubai-property-glossary](https://github.com/taza-ae/dubai-property-glossary)**: property and tenancy terms in English and Arabic, as the laws write them
 - **[dubai-property-qa](https://github.com/taza-ae/dubai-property-qa)**: a question set that tests how well language models know Dubai property rules
+- **[uae-arabic-amounts](https://github.com/taza-ae/uae-arabic-amounts)**: dirham amounts written out in Arabic and English, with the grammar rule behind every word and a checker
+- **[dubai-housing-docs-bench](https://github.com/taza-ae/dubai-housing-docs-bench)**: 600 made-up contracts, bills and cheques in English and Arabic, to test how well a model reads them
 
 </details>
 
