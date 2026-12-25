@@ -43,7 +43,7 @@ We have worked with Dubai homes since 2019 and have let more than 2,000 apartmen
 Tap a theme to open its list. Every table comes with its source, its method and its licence.
 
 <details open>
-<summary><b>Prices and rents</b> · 6</summary>
+<summary><b>Prices and rents</b> · 8</summary>
 
 - **[dubai-net-rental-yields](https://github.com/taza-ae/dubai-net-rental-yields)**: rental yield of apartments by area, before and after the building service charge
 - **[dubai-rent-and-salary](https://github.com/taza-ae/dubai-rent-and-salary)**: city rents of new flat leases by bedrooms, set against a monthly pay · [calculator](https://taza-ae.github.io/dubai-rent-and-salary/)
@@ -51,6 +51,8 @@ Tap a theme to open its list. Every table comes with its source, its method and 
 - **[dubai-golden-visa-line](https://github.com/taza-ae/dubai-golden-visa-line)**: registered home sales just above and just below the Golden Visa threshold, year by year · [live page](https://taza-ae.github.io/dubai-golden-visa-line/)
 - **[dubai-homes-pipeline](https://github.com/taza-ae/dubai-homes-pipeline)**: homes due and homes finished by year, city totals from the projects register · [live page](https://taza-ae.github.io/dubai-homes-pipeline/)
 - **[dubai-official-indices](https://github.com/taza-ae/dubai-official-indices)**: the published home price and rent indices in one tidy table · [live page](https://taza-ae.github.io/dubai-official-indices/)
+- **[ch-dubai-price-index](https://github.com/taza-ae/ch-dubai-price-index)**: the official home price indices of Switzerland and Dubai on one base, quarter by quarter · [live page](https://taza-ae.github.io/ch-dubai-price-index/)
+- **[hk-tw-dubai-yield-benchmark](https://github.com/taza-ae/hk-tw-dubai-yield-benchmark)**: Hong Kong flat yields, the Taipei price index and Dubai yields side by side, each from its official file · [live page](https://taza-ae.github.io/hk-tw-dubai-yield-benchmark/)
 
 </details>
 
@@ -77,20 +79,22 @@ Tap a theme to open its list. Every table comes with its source, its method and 
 </details>
 
 <details>
-<summary><b>Dubai from space</b> · 5</summary>
+<summary><b>Dubai from space</b> · 6</summary>
 
 - **[dubai-coastline](https://github.com/taza-ae/dubai-coastline)**: the shoreline year by year since 1984 and the land each island added · [live map](https://huggingface.co/spaces/taza-ae/dubai-coastline-through-time)
 - **[dubai-night-lights](https://github.com/taza-ae/dubai-night-lights)**: how bright the city is at night, year by year since 1992, from two satellite records
 - **[dubai-reclaimed-story](https://github.com/taza-ae/dubai-reclaimed-story)**: a scroll story of the shore changing since 1984, with charts and a film to reuse · [read the story](https://taza-ae.github.io/dubai-reclaimed-story/)
 - **[dubai-islands](https://github.com/taza-ae/dubai-islands)**: man-made islands and reclaimed shores: dates, area and outlines measured from satellite pictures · [live page](https://taza-ae.github.io/dubai-islands/)
+- **[dubai-geoparquet](https://github.com/taza-ae/dubai-geoparquet)**: the yearly shorelines and the island outlines as GeoParquet, ready for DuckDB and GeoPandas
 - **[dubai-from-space](https://github.com/taza-ae/dubai-from-space)**: green and built-up area of the city by year, from satellite data · [live page](https://taza-ae.github.io/dubai-from-space/)
 
 </details>
 
 <details>
-<summary><b>The city on a map</b> · 4</summary>
+<summary><b>The city on a map</b> · 5</summary>
 
 - **[dubai-metro](https://github.com/taza-ae/dubai-metro)**: lines and stations as GeoJSON, every station name with its dates, monthly trips per station · [live map](https://huggingface.co/spaces/taza-ae/dubai-metro-timeline)
+- **[dubai-metro-gtfs](https://github.com/taza-ae/dubai-metro-gtfs)**: a reference schedule of the Metro and Tram as GTFS for trying out routing software, not the operator's timetable
 - **[dubai-growth](https://github.com/taza-ae/dubai-growth)**: residents and building permits of every community, year by year
 - **[taza-demos](https://github.com/taza-ae/taza-demos)**: Makani finder, the coastline through time and the metro as it grew
 - **[arabic-map-labels-lab](https://github.com/taza-ae/arabic-map-labels-lab)**: a test stand that shows how five web map libraries draw Arabic place names, and how to fix what breaks · [open the stand](https://taza-ae.github.io/arabic-map-labels-lab/)
@@ -133,11 +137,14 @@ Tap a theme to open its list. Every table comes with its source, its method and 
 </details>
 
 <details open>
-<summary><b>Tools</b> · 15</summary>
+<summary><b>Tools</b> · 18</summary>
 
 - **[makani](https://github.com/taza-ae/makani)**: Dubai Makani numbers to coordinates and back, offline, for JavaScript and Python · [live map](https://huggingface.co/spaces/taza-ae/makani-finder)
 - **makani in other languages**: the same converter, tested on the same vectors, for [Go](https://github.com/taza-ae/makani-go), [Rust](https://github.com/taza-ae/makani-rs), [Dart and Flutter](https://github.com/taza-ae/makani-dart), [PHP](https://github.com/taza-ae/makani-php), [R](https://github.com/taza-ae/taza-dubai-r), and as a [VS Code extension](https://github.com/taza-ae/makani-vscode) and [WordPress blocks](https://github.com/taza-ae/taza-makani-wp)
 - **[dubai-sql-explorer](https://github.com/taza-ae/dubai-sql-explorer)**: SQL in the browser over the open tables of this library, with ready questions to start from · [open the explorer](https://taza-ae.github.io/dubai-sql-explorer/)
+- **[dubai-open-data-api](https://github.com/taza-ae/dubai-open-data-api)**: figures and rules about Dubai homes as plain JSON files at fixed addresses, with an OpenAPI description
+- **[dubai-evidence-bi](https://github.com/taza-ae/dubai-evidence-bi)**: a report in SQL and Markdown over the yield, price index and coastline tables, every chart a query · [live page](https://taza-ae.github.io/dubai-evidence-bi/)
+- **[dubai-open-data-vercel-template](https://github.com/taza-ae/dubai-open-data-vercel-template)**: a one-page Next.js starter with rental yields by area and the official price index inside it
 - **[uae-validators](https://github.com/taza-ae/uae-validators)**: checks for Emirates ID, tax, IBAN, phone and plate numbers, each rule with its source, for JavaScript and Python · [try a number](https://taza-ae.github.io/uae-validators/)
 - **[uae-address-kit](https://github.com/taza-ae/uae-address-kit)**: UAE addresses for checkout and sign-up forms, in English and Arabic, for JavaScript and Python · [try the form](https://taza-ae.github.io/uae-address-kit/)
 - **[makani-qgis](https://github.com/taza-ae/makani-qgis)**: a plugin that turns Makani numbers into points on a map and points into numbers, offline
