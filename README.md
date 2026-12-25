@@ -11,6 +11,17 @@
 rental contracts registered with the Dubai Land Department and shows what homes sold for, what they rent for and
 what they yield. What we build and clean on the way, we publish here as open data and tools.
 
+We have worked with Dubai homes since 2019 and have let more than 2,000 apartments, from offices in DIFC and JVC.
+
+<table>
+  <tr>
+    <td width="25%" align="center"><b>2019</b><br><sub>working with Dubai homes since</sub></td>
+    <td width="25%" align="center"><b>2,000+</b><br><sub>apartments let</sub></td>
+    <td width="25%" align="center"><b>50+</b><br><sub>open datasets and tools</sub></td>
+    <td width="25%" align="center"><b>30+</b><br><sub>editions on Hugging Face and Kaggle</sub></td>
+  </tr>
+</table>
+
 **[Open the map](https://taza.ae/?utm_source=github&utm_medium=referral&utm_campaign=taza-ae&utm_content=readme)** · [Open data](https://taza.ae/open-data/?utm_source=github&utm_medium=referral&utm_campaign=taza-ae&utm_content=readme) · [How we count](https://taza.ae/research/?utm_source=github&utm_medium=referral&utm_campaign=taza-ae&utm_content=readme) · [Hugging Face](https://huggingface.co/taza-ae) · [Kaggle](https://www.kaggle.com/tazaae)
 
 ## Start here
