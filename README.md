@@ -1,9 +1,6 @@
 <p align="center">
   <a href="https://taza.ae/?utm_source=github&utm_medium=referral&utm_campaign=taza-ae&utm_content=readme">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="img/header-dark.png">
-      <img src="img/header-light.png" alt="taza.ae: open data and maps of Dubai" width="100%">
-    </picture>
+    <img src="img/header-map-room.jpg" alt="taza.ae: open data and maps of Dubai. Registered deals only, every figure with its source" width="100%">
   </a>
 </p>
 
@@ -32,11 +29,11 @@ We have worked with Dubai homes since 2019 and have let more than 2,000 apartmen
     <td width="50%" valign="top"><a href="https://github.com/taza-ae/dubai-net-rental-yields"><img src="https://github.com/taza-ae/dubai-net-rental-yields/raw/main/img/cover.png" alt="Rental yields in Dubai by area: the cover" width="100%"></a><br><b><a href="https://github.com/taza-ae/dubai-net-rental-yields">Net rental yields</a></b><br><sub>What a flat yields after the building service charge, area by area</sub></td>
   </tr>
   <tr>
-    <td width="50%" valign="top"><a href="https://taza.ae/research/how-dubai-built-its-coast/?utm_source=github&utm_medium=referral&utm_campaign=taza-ae&utm_content=readme"><img src="https://github.com/taza-ae/dubai-reclaimed-story/raw/main/img/cover.png" alt="The coast Dubai built: the cover" width="100%"></a><br><b><a href="https://taza.ae/research/how-dubai-built-its-coast/?utm_source=github&utm_medium=referral&utm_campaign=taza-ae&utm_content=readme">How Dubai built its coast</a></b><br><sub>The story of the new shore since 1984, with maps, charts and a film</sub></td>
-    <td width="50%" valign="top"><a href="https://github.com/taza-ae/dubai-rules-mcp"><img src="https://github.com/taza-ae/dubai-rules-mcp/raw/main/img/cover.webp" alt="Dubai property rules for AI agents: the cover" width="100%"></a><br><b><a href="https://github.com/taza-ae/dubai-rules-mcp">Property rules for AI agents</a></b><br><sub>An MCP server: fees, rent law and visas, each answer with its official source</sub></td>
+    <td width="50%" valign="top"><a href="https://taza.ae/research/how-dubai-built-its-coast/?utm_source=github&utm_medium=referral&utm_campaign=taza-ae&utm_content=readme"><img src="https://github.com/taza-ae/dubai-reclaimed-story/raw/main/img/cover.png" alt="The coast Dubai built: the cover" width="100%"></a><br><b><a href="https://taza.ae/research/how-dubai-built-its-coast/?utm_source=github&utm_medium=referral&utm_campaign=taza-ae&utm_content=readme">How Dubai built its coast</a></b><br><sub>The story of the new shore since 1984, with maps, charts and a film · <a href="https://huggingface.co/spaces/taza-ae/dubai-coastline-through-time">live map</a></sub></td>
+    <td width="50%" valign="top"><a href="https://github.com/taza-ae/dubai-rules-mcp"><img src="img/start-rules.webp" alt="Dubai property rules for AI agents: the cover" width="100%"></a><br><b><a href="https://github.com/taza-ae/dubai-rules-mcp">Property rules for AI agents</a></b><br><sub>An MCP server: fees, rent law and visas, each answer with its official source</sub></td>
   </tr>
   <tr>
-    <td width="50%" valign="top"><a href="https://huggingface.co/spaces/taza-ae/dubai-coastline-through-time"><img src="https://github.com/taza-ae/taza-demos/raw/main/img/coastline.webp" alt="Animation: new land appears off the coast of Dubai year by year" width="100%"></a><br><b><a href="https://huggingface.co/spaces/taza-ae/dubai-coastline-through-time">The coast through time</a></b><br><sub>The shoreline every year since 1984, on a live map</sub></td>
+    <td width="50%" valign="top"><a href="https://huggingface.co/spaces/taza-ae/dubai-metro-timeline"><img src="https://github.com/taza-ae/taza-demos/raw/main/img/metro.webp" alt="The Dubai Metro on a map, with a slider of years" width="100%"></a><br><b><a href="https://huggingface.co/spaces/taza-ae/dubai-metro-timeline">The Metro as it grew</a></b><br><sub>Lines and stations from 2009 to the Blue Line, with trips per station</sub></td>
     <td width="50%" valign="top"><a href="https://huggingface.co/spaces/taza-ae/makani-finder"><img src="https://github.com/taza-ae/taza-demos/raw/main/img/makani.webp" alt="The Makani finder: a number and its place on the map" width="100%"></a><br><b><a href="https://huggingface.co/spaces/taza-ae/makani-finder">Makani</a></b><br><sub>Dubai address numbers to coordinates and back, offline</sub></td>
   </tr>
 </table>
@@ -135,7 +132,7 @@ Tap a theme to open its list. Every table comes with its source, its method and 
 
 </details>
 
-<details>
+<details open>
 <summary><b>Tools</b> · 8</summary>
 
 - **[makani](https://github.com/taza-ae/makani)**: Dubai Makani numbers to coordinates and back, offline, for JavaScript and Python · [live map](https://huggingface.co/spaces/taza-ae/makani-finder)
