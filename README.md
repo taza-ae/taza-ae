@@ -1,25 +1,30 @@
 <p align="center">
   <a href="https://taza.ae/?utm_source=github&utm_medium=referral&utm_campaign=taza-ae&utm_content=readme">
-    <img src="img/header-map-room.jpg" alt="taza.ae: open data and maps of Dubai. Registered deals only, every figure with its source" width="100%">
+    <img src="img/header-best-map.jpg" alt="taza.ae: the best map of Dubai property. Open, free, with AI chat. Nobody knows Dubai homes better" width="100%">
   </a>
 </p>
 
-[Taza](https://taza.ae/?utm_source=github&utm_medium=referral&utm_campaign=taza-ae&utm_content=readme) is a Dubai company that makes a free map of Dubai homes. The map reads the sales and
-rental contracts registered with the Dubai Land Department and shows what homes sold for, what they rent for and
-what they yield. What we build and clean on the way, we publish here as open data and tools.
+[Taza](https://taza.ae/?utm_source=github&utm_medium=referral&utm_campaign=taza-ae&utm_content=readme) built the best map of Dubai property in the world, and made it open and free. It reads every sale and every lease registered with the Dubai Land Department, gives every building a straight verdict, and has an AI chat that answers in plain words. The data and tools we built on the way are here, open to everyone.
 
-We have worked with Dubai homes since 2019 and have let more than 2,000 apartments, from offices in DIFC and JVC.
+Nobody knows Dubai property better. Since 2019: thousands of clients, 2,000+ apartments let, 350+ homes in our management.
 
 <table>
   <tr>
-    <td width="25%" align="center"><b>2019</b><br><sub>working with Dubai homes since</sub></td>
+    <td width="25%" align="center"><b>2019</b><br><sub>since</sub></td>
+    <td width="25%" align="center"><b>Thousands</b><br><sub>of clients</sub></td>
     <td width="25%" align="center"><b>2,000+</b><br><sub>apartments let</sub></td>
-    <td width="25%" align="center"><b>50+</b><br><sub>open datasets and tools</sub></td>
-    <td width="25%" align="center"><b>30+</b><br><sub>editions on Hugging Face and Kaggle</sub></td>
+    <td width="25%" align="center"><b>350+</b><br><sub>homes in our management</sub></td>
   </tr>
 </table>
 
 **[Open the map](https://taza.ae/?utm_source=github&utm_medium=referral&utm_campaign=taza-ae&utm_content=readme)** · [Open data](https://taza.ae/open-data/?utm_source=github&utm_medium=referral&utm_campaign=taza-ae&utm_content=readme) · [How we count](https://taza.ae/research/?utm_source=github&utm_medium=referral&utm_campaign=taza-ae&utm_content=readme) · [Hugging Face](https://huggingface.co/taza-ae) · [Kaggle](https://www.kaggle.com/tazaae)
+
+## Work with us
+
+We find the right home in Dubai, buy it with you, handle payment in any form, get the mortgage, furnish, let and manage it, and arrange any visa.
+
+**[Buy a home](https://taza.ae/buy/?utm_source=github&utm_medium=referral&utm_campaign=taza-ae&utm_content=readme)** · **[Let and manage it](https://taza.ae/management/?utm_source=github&utm_medium=referral&utm_campaign=taza-ae&utm_content=readme)** · **[Golden Visa](https://taza.ae/golden-visa/?utm_source=github&utm_medium=referral&utm_campaign=taza-ae&utm_content=readme)** · **[Everything we do](https://taza.ae/about/?utm_source=github&utm_medium=referral&utm_campaign=taza-ae&utm_content=readme)**
+
 
 ## Start here
 
