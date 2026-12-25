@@ -133,9 +133,10 @@ Tap a theme to open its list. Every table comes with its source, its method and 
 </details>
 
 <details open>
-<summary><b>Tools</b> · 8</summary>
+<summary><b>Tools</b> · 15</summary>
 
 - **[makani](https://github.com/taza-ae/makani)**: Dubai Makani numbers to coordinates and back, offline, for JavaScript and Python · [live map](https://huggingface.co/spaces/taza-ae/makani-finder)
+- **makani in other languages**: the same converter, tested on the same vectors, for [Go](https://github.com/taza-ae/makani-go), [Rust](https://github.com/taza-ae/makani-rs), [Dart and Flutter](https://github.com/taza-ae/makani-dart), [PHP](https://github.com/taza-ae/makani-php), [R](https://github.com/taza-ae/taza-dubai-r), and as a [VS Code extension](https://github.com/taza-ae/makani-vscode) and [WordPress blocks](https://github.com/taza-ae/taza-makani-wp)
 - **[dubai-sql-explorer](https://github.com/taza-ae/dubai-sql-explorer)**: SQL in the browser over the open tables of this library, with ready questions to start from · [open the explorer](https://taza-ae.github.io/dubai-sql-explorer/)
 - **[uae-validators](https://github.com/taza-ae/uae-validators)**: checks for Emirates ID, tax, IBAN, phone and plate numbers, each rule with its source, for JavaScript and Python · [try a number](https://taza-ae.github.io/uae-validators/)
 - **[uae-address-kit](https://github.com/taza-ae/uae-address-kit)**: UAE addresses for checkout and sign-up forms, in English and Arabic, for JavaScript and Python · [try the form](https://taza-ae.github.io/uae-address-kit/)
