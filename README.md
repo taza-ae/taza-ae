@@ -1,10 +1,10 @@
 <p align="center">
   <a href="https://taza.ae/?utm_source=github&utm_medium=referral&utm_campaign=taza-ae&utm_content=readme">
-    <img src="img/header-best-map.jpg" alt="taza.ae: the best map of Dubai property. Open, free, with AI chat. Nobody knows Dubai homes better" width="100%">
+    <img src="img/header-best-map.jpg" alt="taza.ae: the best map of Dubai property. Free map and chat. Nobody knows Dubai homes better" width="100%">
   </a>
 </p>
 
-[Taza](https://taza.ae/?utm_source=github&utm_medium=referral&utm_campaign=taza-ae&utm_content=readme) built the best map of Dubai property in the world, and made it open and free. It reads every sale and every lease registered with the Dubai Land Department, gives every building a straight verdict, and has an AI chat that answers in plain words. The data and tools we built on the way are here, open to everyone.
+[Taza](https://taza.ae/?utm_source=github&utm_medium=referral&utm_campaign=taza-ae&utm_content=readme) built the best map of Dubai property in the world, and made it open and free. It reads every sale and every lease registered with the Dubai Land Department, gives every building a straight verdict, and has a chat that answers in plain words. The data and tools we built on the way are here, open to everyone.
 
 Nobody knows Dubai property better. Since 2019: thousands of clients, 2,000+ apartments let, 350+ homes in our management.
 
@@ -18,6 +18,24 @@ Nobody knows Dubai property better. Since 2019: thousands of clients, 2,000+ apa
 </table>
 
 **[Open the map](https://taza.ae/?utm_source=github&utm_medium=referral&utm_campaign=taza-ae&utm_content=readme)** · [Open data](https://taza.ae/open-data/?utm_source=github&utm_medium=referral&utm_campaign=taza-ae&utm_content=readme) · [How we count](https://taza.ae/research/?utm_source=github&utm_medium=referral&utm_campaign=taza-ae&utm_content=readme) · [Hugging Face](https://huggingface.co/taza-ae) · [Kaggle](https://www.kaggle.com/tazaae)
+
+## [Taza Data Desk](https://taza-ae-dubai-data-desk.static.hf.space/)
+
+**20 interactive studies · 78 tables · English and Arabic summaries**
+
+Why did Dubai home prices move in opposite directions for two buyers following the same market? How much does paying rent in instalments cost? Which train will actually take you home?
+
+<table>
+  <tr>
+    <td width="33%" valign="top"><a href="https://github.com/taza-ae/dubai-home-prices-in-foreign-currencies"><img alt="Home prices in 19 currencies" width="100%" src="https://github.com/taza-ae/dubai-home-prices-in-foreign-currencies/raw/main/cover.jpg"></a><br><b><a href="https://github.com/taza-ae/dubai-home-prices-in-foreign-currencies">Home prices in 19 currencies</a></b><br><sub><a href="https://taza-ae-dubai-data-desk.static.hf.space/dubai-home-prices-in-foreign-currencies/explore.html">Explore the data</a> · <a href="https://doi.org/10.5281/zenodo.25669638">DOI</a></sub></td>
+    <td width="33%" valign="top"><a href="https://github.com/taza-ae/dubai-monthly-rent-payments"><img alt="Monthly rent fees" width="100%" src="https://github.com/taza-ae/dubai-monthly-rent-payments/raw/main/cover.jpg"></a><br><b><a href="https://github.com/taza-ae/dubai-monthly-rent-payments">Monthly rent fees</a></b><br><sub><a href="https://taza-ae-dubai-data-desk.static.hf.space/dubai-monthly-rent-payments/explore.html">Explore the data</a> · <a href="https://doi.org/10.5281/zenodo.25669640">DOI</a></sub></td>
+    <td width="33%" valign="top"><a href="https://github.com/taza-ae/dubai-last-metro"><img alt="The last direct metro" width="100%" src="https://github.com/taza-ae/dubai-last-metro/raw/main/cover.jpg"></a><br><b><a href="https://github.com/taza-ae/dubai-last-metro">The last direct metro</a></b><br><sub><a href="https://taza-ae-dubai-data-desk.static.hf.space/dubai-last-metro/explore.html">Explore the data</a> · <a href="https://doi.org/10.5281/zenodo.25669646">DOI</a></sub></td>
+  </tr>
+</table>
+
+[Browse all studies](https://taza-ae-dubai-data-desk.static.hf.space/) · [Hugging Face collection](https://huggingface.co/collections/taza-ae/taza-data-desk-20-dubai-studies-and-interactive-tools-6b303f6dfa5a6c7dfccb16d4) · [Table index](https://taza-ae-dubai-data-desk.static.hf.space/tables.json) · [Newsroom CSV](https://taza-ae-dubai-data-desk.static.hf.space/newsroom.csv) · [JSON Lines](https://taza-ae-dubai-data-desk.static.hf.space/newsroom.jsonl) · [Atom feed](https://taza-ae-dubai-data-desk.static.hf.space/feed.xml)
+
+Estimate [electricity and water bills](https://taza-ae-dubai-utility-bill.static.hf.space/), compare [ownership costs](https://taza-ae-dubai-ownership-costs.static.hf.space/) or check [outdoor conditions by hour](https://taza-ae-dubai-climate-clock.static.hf.space/).
 
 ## Work with us
 
@@ -35,7 +53,7 @@ We find the right home in Dubai, buy it with you, handle payment in any form, ge
   </tr>
   <tr>
     <td width="50%" valign="top"><a href="https://taza.ae/research/how-dubai-built-its-coast/?utm_source=github&utm_medium=referral&utm_campaign=taza-ae&utm_content=readme"><img src="https://github.com/taza-ae/dubai-reclaimed-story/raw/main/img/cover.png" alt="The coast Dubai built: the cover" width="100%"></a><br><b><a href="https://taza.ae/research/how-dubai-built-its-coast/?utm_source=github&utm_medium=referral&utm_campaign=taza-ae&utm_content=readme">How Dubai built its coast</a></b><br><sub>The story of the new shore since 1984, with maps, charts and a film · <a href="https://huggingface.co/spaces/taza-ae/dubai-coastline-through-time">live map</a></sub></td>
-    <td width="50%" valign="top"><a href="https://github.com/taza-ae/dubai-rules-mcp"><img src="img/start-rules.webp" alt="Dubai property rules for AI agents: the cover" width="100%"></a><br><b><a href="https://github.com/taza-ae/dubai-rules-mcp">Property rules for AI agents</a></b><br><sub>An MCP server: fees, rent law and visas, each answer with its official source</sub></td>
+    <td width="50%" valign="top"><a href="https://github.com/taza-ae/dubai-rules-mcp"><img src="img/start-rules.webp" alt="Dubai property rules and sources" width="100%"></a><br><b><a href="https://github.com/taza-ae/dubai-rules-mcp">Property rules and sources</a></b><br><sub>An MCP server: fees, rent law and visas, each answer with its official source</sub></td>
   </tr>
   <tr>
     <td width="50%" valign="top"><a href="https://huggingface.co/spaces/taza-ae/dubai-metro-timeline"><img src="https://github.com/taza-ae/taza-demos/raw/main/img/metro.webp" alt="The Dubai Metro on a map, with a slider of years" width="100%"></a><br><b><a href="https://huggingface.co/spaces/taza-ae/dubai-metro-timeline">The Metro as it grew</a></b><br><sub>Lines and stations from 2009 to the Blue Line, with trips per station</sub></td>
@@ -46,6 +64,43 @@ We find the right home in Dubai, buy it with you, handle payment in any form, ge
 ## Everything we publish
 
 Tap a theme to open its list. Every table comes with its source, its method and its licence.
+
+<details>
+<summary><b>Data Desk · research, charts and calculators</b> · 20</summary>
+
+**Housing**
+
+- [Dubai home prices in 19 currencies](https://github.com/taza-ae/dubai-home-prices-in-foreign-currencies) · [Explore](https://taza-ae-dubai-data-desk.static.hf.space/dubai-home-prices-in-foreign-currencies/explore.html) · [Data](https://huggingface.co/datasets/taza-ae/dubai-home-prices-in-foreign-currencies)
+- [Dubai monthly rent payments. What does zero interest cost?](https://github.com/taza-ae/dubai-monthly-rent-payments) · [Explore](https://taza-ae-dubai-data-desk.static.hf.space/dubai-monthly-rent-payments/explore.html) · [Data](https://huggingface.co/datasets/taza-ae/dubai-monthly-rent-payments)
+- [When does Dubai rent stop covering the mortgage?](https://github.com/taza-ae/dubai-rent-vs-mortgage) · [Explore](https://taza-ae-dubai-data-desk.static.hf.space/dubai-rent-vs-mortgage/explore.html) · [Data](https://huggingface.co/datasets/taza-ae/dubai-rent-vs-mortgage)
+- [How much does an extra bedroom cost in Dubai?](https://github.com/taza-ae/dubai-bedroom-rent-gap) · [Explore](https://taza-ae-dubai-data-desk.static.hf.space/dubai-bedroom-rent-gap/explore.html) · [Data](https://huggingface.co/datasets/taza-ae/dubai-bedroom-rent-gap)
+- [Why a cheaper service charge can take more rent](https://github.com/taza-ae/dubai-service-charge-days) · [Explore](https://taza-ae-dubai-data-desk.static.hf.space/dubai-service-charge-days/explore.html) · [Data](https://huggingface.co/datasets/taza-ae/dubai-service-charge-days)
+- [Why Dubai’s new villa rent index ended a year almost flat](https://github.com/taza-ae/dubai-new-vs-renewal-rents) · [Explore](https://taza-ae-dubai-data-desk.static.hf.space/dubai-new-vs-renewal-rents/explore.html) · [Data](https://huggingface.co/datasets/taza-ae/dubai-new-vs-renewal-rents)
+
+**Mobility**
+
+- [When does the last direct Dubai Metro train leave?](https://github.com/taza-ae/dubai-last-metro) · [Explore](https://taza-ae-dubai-data-desk.static.hf.space/dubai-last-metro/explore.html) · [Data](https://huggingface.co/datasets/taza-ae/dubai-last-metro)
+- [How much of Dubai’s peak toll did free trips offset?](https://github.com/taza-ae/dubai-salik-peak-and-free) · [Explore](https://taza-ae-dubai-data-desk.static.hf.space/dubai-salik-peak-and-free/explore.html) · [Data](https://huggingface.co/datasets/taza-ae/dubai-salik-peak-and-free)
+- [Which UK airports sent flights to Dubai on time?](https://github.com/taza-ae/uk-to-dubai-flight-delays) · [Explore](https://taza-ae-dubai-data-desk.static.hf.space/uk-to-dubai-flight-delays/explore.html) · [Data](https://huggingface.co/datasets/taza-ae/uk-to-dubai-flight-delays)
+- [The Dubai Metro station that changes the ranking](https://github.com/taza-ae/dubai-metro-station-shares) · [Explore](https://taza-ae-dubai-data-desk.static.hf.space/dubai-metro-station-shares/explore.html) · [Data](https://huggingface.co/datasets/taza-ae/dubai-metro-station-shares)
+- [The UAE petrol bill that depends on when you drive](https://github.com/taza-ae/uae-fuel-tank-cost) · [Explore](https://taza-ae-dubai-data-desk.static.hf.space/uae-fuel-tank-cost/explore.html) · [Data](https://huggingface.co/datasets/taza-ae/uae-fuel-tank-cost)
+
+**Weather**
+
+- [Which Dubai airport is hotter at dawn and in the afternoon?](https://github.com/taza-ae/dubai-two-airports-weather) · [Explore](https://taza-ae-dubai-data-desk.static.hf.space/dubai-two-airports-weather/explore.html) · [Data](https://huggingface.co/datasets/taza-ae/dubai-two-airports-weather)
+- [How much warmer is the sea off Dubai in autumn at similar air temperatures?](https://github.com/taza-ae/dubai-sea-and-air-temperature) · [Explore](https://taza-ae-dubai-data-desk.static.hf.space/dubai-sea-and-air-temperature/explore.html) · [Data](https://huggingface.co/datasets/taza-ae/dubai-sea-and-air-temperature)
+- [Did Dubai’s rain fall in one spell?](https://github.com/taza-ae/dubai-rain-in-a-day) · [Explore](https://taza-ae-dubai-data-desk.static.hf.space/dubai-rain-in-a-day/explore.html) · [Data](https://huggingface.co/datasets/taza-ae/dubai-rain-in-a-day)
+- [When dust and low visibility overlap at Dubai International](https://github.com/taza-ae/dubai-airport-visibility) · [Explore](https://taza-ae-dubai-data-desk.static.hf.space/dubai-airport-visibility/explore.html) · [Data](https://huggingface.co/datasets/taza-ae/dubai-airport-visibility)
+
+**City**
+
+- [How many project units did Dubai finish per 1,000 residents added?](https://github.com/taza-ae/dubai-completions-and-population) · [Explore](https://taza-ae-dubai-data-desk.static.hf.space/dubai-completions-and-population/explore.html) · [Data](https://huggingface.co/datasets/taza-ae/dubai-completions-and-population)
+- [How often can satellites see water at Al Qudra and Hatta?](https://github.com/taza-ae/dubai-lakes-from-space) · [Explore](https://taza-ae-dubai-data-desk.static.hf.space/dubai-lakes-from-space/explore.html) · [Data](https://huggingface.co/datasets/taza-ae/dubai-lakes-from-space)
+- [When Dubai can call eleven cities](https://github.com/taza-ae/dubai-workday-overlap) · [Explore](https://taza-ae-dubai-data-desk.static.hf.space/dubai-workday-overlap/explore.html) · [Data](https://huggingface.co/datasets/taza-ae/dubai-workday-overlap)
+- [Where half of Dubai lives, down to the last 966 residents](https://github.com/taza-ae/dubai-population-concentration) · [Explore](https://taza-ae-dubai-data-desk.static.hf.space/dubai-population-concentration/explore.html) · [Data](https://huggingface.co/datasets/taza-ae/dubai-population-concentration)
+- [When Dubai built up, where did green cover and light grow together?](https://github.com/taza-ae/dubai-growth-from-orbit) · [Explore](https://taza-ae-dubai-data-desk.static.hf.space/dubai-growth-from-orbit/explore.html) · [Data](https://huggingface.co/datasets/taza-ae/dubai-growth-from-orbit)
+
+</details>
 
 <details open>
 <summary><b>Prices and rents</b> · 8</summary>
@@ -194,7 +249,7 @@ The main rules, with their thresholds, are on [How we count](https://taza.ae/res
 
 > Source: Taza (https://taza.ae), name of the dataset
 
-Articles, apps and AI products: please show this line with the link. Where a table is built on official records, its
+When you reuse a table in an article or product, please include this line and link. Where a table is built on official records, its
 README also names the publisher of the records.
 
 ## Corrections and contact
