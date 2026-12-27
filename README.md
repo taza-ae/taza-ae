@@ -19,6 +19,14 @@ Nobody knows Dubai property better. Since 2019: thousands of clients, 2,000+ apa
 
 **[Open the map](https://taza.ae/?utm_source=github&utm_medium=referral&utm_campaign=taza-ae&utm_content=readme)** · [Open data](https://taza.ae/open-data/?utm_source=github&utm_medium=referral&utm_campaign=taza-ae&utm_content=readme) · [How we count](https://taza.ae/research/?utm_source=github&utm_medium=referral&utm_campaign=taza-ae&utm_content=readme) · [Hugging Face](https://huggingface.co/taza-ae) · [Kaggle](https://www.kaggle.com/tazaae)
 
+## [Dubai charts for editors](https://taza.ae/research/press/republish/)
+
+Download a chart with the finding, caveats, source credits and version DOI. Paste a fixed figure into an article or use an iframe to follow future updates.
+
+[Monthly briefing](https://taza.ae/research/press/monthly/) · [Chart RSS](https://taza.ae/research/press/republish/rss.xml) · [JSON for publishers](https://taza.ae/research/press/republish/stories.json)
+
+[Compare Dubai’s coast in 2005 and 2010](https://taza.ae/research/press/coast/) · [Plan a 2027 call across three cities](https://taza.ae/research/press/meetings/)
+
 ## [Taza Dubai Indices](https://taza-ae-dubai-indices.static.hf.space/)
 
 | Monthly calculator | Question | Source |
