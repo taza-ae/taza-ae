@@ -19,6 +19,18 @@ Nobody knows Dubai property better. Since 2019: thousands of clients, 2,000+ apa
 
 **[Open the map](https://taza.ae/?utm_source=github&utm_medium=referral&utm_campaign=taza-ae&utm_content=readme)** · [Open data](https://taza.ae/open-data/?utm_source=github&utm_medium=referral&utm_campaign=taza-ae&utm_content=readme) · [How we count](https://taza.ae/research/?utm_source=github&utm_medium=referral&utm_campaign=taza-ae&utm_content=readme) · [Hugging Face](https://huggingface.co/taza-ae) · [Kaggle](https://www.kaggle.com/tazaae)
 
+## [Taza Dubai Indices](https://taza-ae-dubai-indices.static.hf.space/)
+
+| Monthly calculator | Question | Source |
+| --- | --- | --- |
+| [Affordability](https://taza-ae-dubai-indices.static.hf.space/dubai-affordability-index/explore.html) | How much of the rent does a fixed salary cover? | [Data](https://github.com/taza-ae/dubai-affordability-index) |
+| [Living costs](https://taza-ae-dubai-indices.static.hf.space/dubai-cost-of-living-index/explore.html) | How does a new lease change a renter’s basket? | [Data](https://github.com/taza-ae/dubai-cost-of-living-index) |
+| [Rental pressure](https://taza-ae-dubai-indices.static.hf.space/dubai-rental-pressure-index/explore.html) | Are rents rising faster on renewals or new leases? | [Data](https://github.com/taza-ae/dubai-rental-pressure-index) |
+| [Housing supply](https://taza-ae-dubai-indices.static.hf.space/dubai-housing-supply-monitor/explore.html) | How many units are in completed projects, including non-residential space? | [Data](https://github.com/taza-ae/dubai-housing-supply-monitor) |
+| [Net yield](https://taza-ae-dubai-indices.static.hf.space/dubai-net-yield-index/explore.html) | What share of the price does rent cover after service charges? | [Data](https://github.com/taza-ae/dubai-net-yield-index) |
+
+[Monthly Atom feed](https://taza-ae-dubai-indices.static.hf.space/feed.xml) · [20 studies and 5 indices · JSON](https://taza-ae-dubai-indices.static.hf.space/library.json)
+
 ## [Taza Data Desk](https://taza-ae-dubai-data-desk.static.hf.space/)
 
 **20 interactive studies · 78 tables · English and Arabic summaries**
