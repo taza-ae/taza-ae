@@ -34,15 +34,17 @@ What can a map tell you about a place? Try changing a distance, a date or a sing
 <a href="https://taza.ae/research/satellite/island-gaps/"><img width="49%" src="https://raw.githubusercontent.com/taza-ae/dubai-island-gaps/v1.0.0/public/main.png" alt="At a 110 metre limit, removing the same link keeps 85 island shapes together on the pixel map and splits them into 45 and 40 on simplified outlines."></a>
 <a href="https://taza.ae/research/satellite/metro-green-radius/"><img width="49%" src="https://raw.githubusercontent.com/taza-ae/dubai-metro-green-radius/v1.0.0/public/main.png" alt="The Gardens leads at 600 metres. Al Fardan Exchange leads at 650 metres. Mapped vegetation cannot measure shade."></a>
 
-| Try the map | A question to investigate | Reproduce |
+| Try the study | A question to investigate | Reproduce |
 | --- | --- | --- |
+| [Lucerne and Pilatus, Switzerland](https://taza.ae/research/satellite/lucerne-pilatus-sunshine/) | On 327 winter days without sunshine in Lucerne, how often did the mountain station get six hours or more? | [Code](https://github.com/taza-ae/lucerne-pilatus-sunshine) · [DOI](https://doi.org/10.5281/zenodo.25748091) |
+| [Munich, Germany](https://taza.ae/research/satellite/munich-summer-nights/) | How much does a one-hour change in observation time affect a count of warm mornings? [Compare 33 months in German](https://taza.ae/research/satellite/munich-summer-nights/monatswerte/). | [Code](https://github.com/taza-ae/munich-summer-nights) · [DOI](https://doi.org/10.5281/zenodo.25745724) |
 | [The World, Dubai](https://taza.ae/research/satellite/island-gaps/) | Why does removing one link split a group of 85 on only one of two maps? | [Code](https://github.com/taza-ae/dubai-island-gaps) · [DOI](https://doi.org/10.5281/zenodo.25744164) |
 | [Dubai Metro](https://taza.ae/research/satellite/metro-green-radius/) | Which of 53 stations has the most vegetation nearby? Move the boundary by 50 metres. | [Code](https://github.com/taza-ae/dubai-metro-green-radius) · [DOI](https://doi.org/10.5281/zenodo.25742858) |
 | [Dubai after dark](https://taza.ae/research/satellite/green-and-bright/) | Why do two rankings share twice as many squares when you include one more rank? | [Code](https://github.com/taza-ae/dubai-satellite-rankings) · [DOI](https://doi.org/10.5281/zenodo.25741756) |
 | [Western Cape, South Africa](https://taza.ae/research/satellite/water-month-reversal/) | Compare the same two years in January and December. Does the mapped water change in the same direction? | [Code](https://github.com/taza-ae/cape-water-month-reversal) · [DOI](https://doi.org/10.5281/zenodo.25743586) |
 | [Sau and Susqueda, Catalonia](https://taza.ae/research/satellite/ter-reservoirs/) | Does more blue on a map mean more stored water? Check 1,096 days of measurements. | [Code](https://github.com/taza-ae/catalonia-reservoir-comparison) · [DOI](https://doi.org/10.5281/zenodo.25744808) |
 
-**For publishers** · [Satellite RSS](https://taza.ae/research/press/sources/labs.xml) · [JSON Feed with tables](https://taza.ae/research/press/sources/labs.json) · [Full data catalogue](https://taza.ae/research/press/sources/dcat.jsonld). Credit Taza Research and the named providers. Keep the source notices, link to the study and indicate any changes. Check the terms on each study before reuse.
+**For publishers** · [Research library](https://taza.ae/research/press/archive/) · [Citation metadata](https://taza.ae/research/press/archive/archive.json) · [Satellite RSS](https://taza.ae/research/press/sources/labs.xml) · [JSON Feed with tables](https://taza.ae/research/press/sources/labs.json) · [Full data catalogue](https://taza.ae/research/press/sources/dcat.jsonld). Credit Taza Research and the named providers. Keep the source notices, link to the study and indicate any changes. Check the terms on each study before reuse.
 
 ## [Taza Dubai Indices](https://taza-ae-dubai-indices.static.hf.space/)
 
