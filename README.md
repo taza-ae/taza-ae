@@ -27,7 +27,11 @@ How many [one-bedroom leases](https://taza.ae/research/studies/dubai-rent-by-flo
 
 ## [Dubai charts for editors](https://taza.ae/research/press/republish/)
 
-Download a chart with the finding, caveats, source credits and version DOI. Paste a fixed figure into an article or use an iframe to follow future updates.
+Choose from **40 charts** with a finding, caveats, source credits and an archived edition. Download a press kit for a dated story. For 25 charts you can also embed an updating iframe.
+
+- **Newsrooms** · [Try a chart about Dubai rents](https://taza.ae/research/press/republish/#dubai-rent-by-floor-area) or [download three tables with notes for Datawrapper and Flourish](https://taza.ae/research/press/republish/taza-newsroom-pilot.zip).
+- **Analysts** · [Run a notebook](https://github.com/taza-ae/taza-ae/blob/main/examples/dubai-rent.ipynb) to compare one-bedroom rents by floor area across 49 areas. [Import a table](https://taza.ae/research/press/sources/?study=dubai-rent-by-floor-area) and copy its linked credit in HTML or Markdown.
+- **Developers** · [Add a rental index chart to a website](https://github.com/taza-ae/taza-ae/blob/main/examples/rent-tracker.md) with a single HTML file. [Download the example](https://taza.ae/research/press/sources/taza-rental-pressure-example.zip) or [use the Python exporter](https://github.com/taza-ae/taza-ae/tree/main/examples).
 
 [Monthly briefing](https://taza.ae/research/press/monthly/) · [Chart RSS](https://taza.ae/research/press/republish/rss.xml) · [JSON for publishers](https://taza.ae/research/press/republish/stories.json)
 
@@ -287,7 +291,7 @@ The main rules, with their thresholds, are on [How we count](https://taza.ae/res
 
 - **Open here:** area and city tables, shapes, code lists and libraries, free to reuse with credit. Each repository names its licence: CC BY 4.0 or the Dubai Open Data Licence for data, MIT for code.
 - **On the site:** the figures of each building, free to read on its page on [taza.ae](https://taza.ae/?utm_source=github&utm_medium=referral&utm_campaign=taza-ae&utm_content=readme).
-  The site is made for people; collecting it by script is not allowed by its [terms](https://taza.ae/terms/?utm_source=github&utm_medium=referral&utm_campaign=taza-ae&utm_content=readme).
+  For automated access, use only the [listed public Research files](https://taza.ae/research/press/sources/access.json) under the [Research terms](https://taza.ae/terms/#research-feeds). This permission does not extend to scraping map or building pages.
 - **The records themselves:** published by the Dubai Land Department on the [Dubai Data portal](https://data.dubai/). Take them from the publisher.
 
 ## How to credit

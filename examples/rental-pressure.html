@@ -1,0 +1,172 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Dubai rent tracker · Taza Research</title>
+<style>
+.tz-rent {
+  max-width: 38rem; margin: 1rem auto; background: #fff; color: #102b35;
+  font: 1rem/1.45 system-ui,sans-serif; border: 1px solid #c7d6db;
+  border-radius: 14px; overflow: hidden; overflow-wrap: anywhere;
+}
+.tz-rent [hidden] { display:none !important }
+.tz-rent .tz-strip { background: #102b35; color:#fff; font-size:.8rem;
+  font-weight:700; letter-spacing:.08em; padding:.8rem 5%; text-transform:uppercase }
+.tz-rent .tz-strip::before { content:""; display:inline-block; width:.65em;
+  height:.65em; border-radius:50%; background:#fe7949; margin-right:.55em }
+.tz-rent .tz-main { padding: 1.2rem 5% .6rem }
+.tz-rent h2 { color:inherit; font: 700 1.55rem/1.16 system-ui,sans-serif;
+  margin:0 0 .8rem; letter-spacing:-.025em }
+.tz-rent p { margin:.55rem 0 }
+.tz-rent a { color:#005f65; text-decoration:underline; text-underline-offset:.14em }
+.tz-rent .tz-controls { display:flex; flex-wrap:wrap; gap:.65rem }
+.tz-rent label { flex:1 1 11rem; font-size:.87rem; font-weight:600 }
+.tz-rent select { display:block; min-height:44px; margin-top:.2rem;
+  border:1px solid #95acb2; border-radius:6px; padding:.45rem; width:100%;
+  background:#fff; color:#102b35; font: 1rem system-ui,sans-serif }
+.tz-rent strong { display:block; font-size:2.1rem; letter-spacing:-.035em; color:#006960 }
+.tz-rent [data-reading] { font-variant-numeric: tabular-nums }
+.tz-rent [data-reading] p { margin:.85rem 0 }
+.tz-rent .tz-label { display:flex; flex-wrap:wrap; justify-content:space-between; gap:.3rem }
+.tz-rent svg { display:block; width:100%; height:14px; margin:.28rem 0 .75rem;
+  background:#eef3f4; border-radius:2px }
+.tz-rent .tz-small, .tz-rent figcaption { font-size:.86rem; color:#405b66 }
+.tz-rent figcaption { padding:1rem 5%; border-top:1px solid #dce6e9; background:#f7fafa }
+.tz-rent summary { cursor:pointer; margin-top:.45rem; text-decoration:underline }
+.tz-rent :focus-visible { outline:3px solid #ae3f18; outline-offset:2px }
+</style>
+<body>
+<figure class="tz-rent" lang="en" data-taza-rent>
+  <div class="tz-strip">Dubai &nbsp; / &nbsp; Rental pressure</div>
+  <div class="tz-main">
+    <h2>How did rents move on renewals and new leases?</h2>
+    <div class="tz-controls" data-controls hidden>
+      <label>Homes
+        <select data-type>
+          <option>All homes</option>
+          <option>Apartments</option>
+          <option>Villas</option>
+        </select>
+      </label>
+      <label>Three months ending
+        <select data-end></select>
+      </label>
+    </div>
+    <div data-reading aria-live="polite" aria-atomic="true" hidden>
+      <p><strong data-gap></strong><span data-summary></span></p>
+      <div class="tz-label">Renewals <b data-renew></b></div>
+      <svg viewBox="0 0 200 14" preserveAspectRatio="none" aria-hidden="true">
+        <rect data-rbar fill="#00766d" height="14" width="0"/>
+        <path d="M100 0v14" stroke="#102b35" vector-effect="non-scaling-stroke"/>
+      </svg>
+      <div class="tz-label">New leases <b data-new></b></div>
+      <svg viewBox="0 0 200 14" preserveAspectRatio="none" aria-hidden="true">
+        <rect data-nbar fill="#bb471f" height="14" width="0"/>
+        <path d="M100 0v14" stroke="#102b35" vector-effect="non-scaling-stroke"/>
+      </svg>
+      <p class="tz-small" data-scale></p>
+    </div>
+    <p class="tz-small" data-status role="status">Choose a period in the linked study to compare rents.</p>
+    <p class="tz-small">The gap measures renewal growth minus new lease growth in percentage points.
+      All homes uses a fixed mix of apartments and villas. Either group can have the higher rent in dirhams.</p>
+  </div>
+  <figcaption>
+    <a href="https://taza.ae/research/studies/dubai-rental-pressure-index/">Taza Research · Taza Rental Pressure Index</a><br>
+    Data from Dubai Data and Statistics Establishment,
+    <a href="https://data.dubai/o/dda/data-services/dataset-metadata?datasetId=250159075&amp;download=true">Ejari rent indices, table 250159075</a>.
+    <details>
+      <summary>Method, downloads and reuse</summary>
+      <p>Taza reshaped the monthly indices and calculated growth differences.
+        This display filters and rounds the results independently. Figures may differ slightly due to rounding.
+        No government endorsement is implied.</p>
+      <p><a href="https://github.com/taza-ae/dubai-rental-pressure-index/blob/main/METHOD.md">Method</a> ·
+        <a href="https://taza.ae/research/desk/dubai-rental-pressure-index/records.json">JSON</a> ·
+        <a href="https://taza.ae/research/desk/dubai-rental-pressure-index/data.csv">CSV</a></p>
+      Data and adaptations retain the
+      <a href="https://github.com/taza-ae/dubai-rental-pressure-index/blob/main/NOTICE.md">Dubai Open Data Licence and source credits</a>.
+      Text and chart © Taza Research,
+      <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>. Keep the credits and describe any changes.
+    </details>
+  </figcaption>
+  <script>
+  (() => {
+    'use strict';
+    const root = document.currentScript.closest('[data-taza-rent]');
+    const el = name => root.querySelector('[data-' + name + ']');
+    const endpoint = 'https://taza.ae/research/desk/dubai-rental-pressure-index/records.json';
+    const fields = [
+      ['renew_pct', 'new_pct', 'pressure_pp'],
+      ['apt_renew_pct', 'apt_new_pct', 'apt_gap_pp'],
+      ['villa_renew_pct', 'villa_new_pct', 'villa_gap_pp']
+    ];
+    const stamp = new Date();
+    const monthNow = stamp.getUTCFullYear() * 12 + stamp.getUTCMonth();
+    const number = new Intl.NumberFormat('en', {
+      signDisplay: 'exceptZero', minimumFractionDigits: 2, maximumFractionDigits: 2
+    });
+    const date = new Intl.DateTimeFormat('en', {month:'short', year:'numeric', timeZone:'UTC'});
+    const label = s => date.format(new Date(s + '-01T00:00:00Z'));
+    function month(s) {
+      if (typeof s !== 'string' || !/^20\d{2}-(0[1-9]|1[0-2])$/.test(s)) throw Error();
+      return Number(s.slice(0,4)) * 12 + Number(s.slice(5)) - 1;
+    }
+    function check(rows) {
+      if (!Array.isArray(rows) || !rows.length || rows.length > 1200) throw Error();
+      let previous = -1;
+      for (const row of rows) {
+        const end = month(row.month);
+        if (end <= previous || end > monthNow || end - month(row.start) !== 3) throw Error();
+        previous = end;
+        for (const group of fields) {
+          const [r, n, g] = group.map(k => row[k]);
+          if (![r, n, g].every(Number.isFinite) || r < -100 || n < -100 ||
+              Math.abs(r - n - g) > 0.000002) throw Error();
+        }
+      }
+      return rows;
+    }
+    function bar(rect, change, scale) {
+      const width = 100 * (Math.abs(change) / scale);
+      rect.setAttribute('width', width);
+      rect.setAttribute('x', change < 0 ? 100 - width : 100);
+    }
+    async function load() {
+      el('status').textContent = 'Checking published readings…';
+      const controller = new AbortController();
+      const timer = setTimeout(() => controller.abort(), 7000);
+      try {
+        const response = await fetch(endpoint, {credentials:'omit', referrerPolicy:'no-referrer',
+          redirect:'error', signal:controller.signal});
+        if (!response.ok || !/^application\/json\b/i.test(response.headers.get('content-type') || '')) throw Error();
+        const rows = check(await response.json()).reverse();
+        const scale = Math.max(1, Math.ceil(Math.max(...rows.flatMap(row =>
+          fields.flatMap(([a,b]) => [Math.abs(row[a]), Math.abs(row[b])])))));
+        for (const row of rows) el('end').add(new Option(label(row.month), row.month));
+        function draw() {
+          const row = rows[el('end').selectedIndex];
+          const [r,n,g] = fields[el('type').selectedIndex].map(k => row[k]);
+          el('gap').textContent = number.format(g) + ' pp';
+          el('summary').textContent = 'Growth gap from ' + label(row.start) + ' to ' + label(row.month) + '.';
+          el('renew').textContent = number.format(r) + '%';
+          el('new').textContent = number.format(n) + '%';
+          bar(el('rbar'), r, scale);
+          bar(el('nbar'), n, scale);
+          el('scale').textContent = 'Both scales run from −' + scale + '% to +' + scale + '%. The centre line marks zero.';
+        }
+        draw();
+        el('type').addEventListener('change', draw);
+        el('end').addEventListener('change', draw);
+        const latest = rows[0].month;
+        el('status').textContent = (monthNow - month(latest) > 2 ? 'Historical series. ' : '') +
+          'Data through ' + label(latest) + '.';
+        el('controls').hidden = el('reading').hidden = false;
+      } catch {
+        el('status').textContent = 'Readings unavailable. Open the Taza Research study below for the source table.';
+      } finally { clearTimeout(timer); }
+    }
+    load();
+  })();
+  </script>
+</figure>
+</body>
+</html>
