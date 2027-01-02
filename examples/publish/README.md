@@ -7,7 +7,7 @@ Pick the monthly measure you need. Keep a dated copy of the figure in a news sto
 | Use case | Start here |
 | --- | --- |
 | Article or newsletter | [Copy the HTML or Markdown](https://taza.ae/research/press/sources/publisher.html) |
-| Self-hosted WordPress | [Instructions](wordpress/) · [Installable ZIP](https://raw.githubusercontent.com/taza-ae/taza-ae/main/examples/publish/downloads/taza-index-charts.zip) |
+| Self-hosted WordPress | [Try the demo](https://playground.wordpress.net/?blueprint-url=https%3A%2F%2Fraw.githubusercontent.com%2Ftaza-ae%2Ftaza-ae%2Fmain%2Fexamples%2Fpublish%2Fwordpress%2Fblueprint.json) · [Instructions](wordpress/) · [Installable ZIP](https://raw.githubusercontent.com/taza-ae/taza-ae/main/examples/publish/downloads/taza-index-charts.zip) |
 | Python or Jupyter | [Examples](py/) · [PyPI](https://pypi.org/project/taza-research/) |
 | JavaScript | [Examples](js/) · [Package archive](downloads/taza-research-1.0.1.tgz) |
 | Interactive feature | [Vegetation change](earth/) · [School holidays and camp budgets](family/) |
@@ -23,10 +23,10 @@ from taza_research import load
 print(load("pay").markdown())
 ```
 
-For Node.js 20 or later you can install the exact release archive directly. Check the [file hashes](downloads/SHA256SUMS) before deploying.
+For Node.js 20 or later use [@taza/research on npm](https://www.npmjs.com/package/@taza/research) or download the exact release archive. Check the [file hashes](downloads/SHA256SUMS) before deploying.
 
 ```sh
-npm install https://raw.githubusercontent.com/taza-ae/taza-ae/main/examples/publish/downloads/taza-research-1.0.1.tgz
+npm install @taza/research@1.0.1
 node --input-type=module -e "import {load} from '@taza/research'; console.log((await load('pay')).markdown())"
 ```
 

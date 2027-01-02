@@ -1,0 +1,21 @@
+{
+  "$schema": "https://playground.wordpress.net/blueprint-schema.json",
+  "landingPage": "/",
+  "login": true,
+  "steps": [
+    {
+      "step": "installPlugin",
+      "pluginData": {
+        "resource": "url",
+        "url": "https://raw.githubusercontent.com/taza-ae/taza-ae/80ca7bedada75b47d4b6f1d8e307ed1733c1448c/examples/publish/downloads/taza-index-charts.zip"
+      },
+      "options": {
+        "activate": true
+      }
+    },
+    {
+      "step": "runPHP",
+      "code": "<?php\nrequire_once '/wordpress/wp-load.php';\n$body = '<!-- wp:paragraph --><p>Try these five shortcodes on this temporary WordPress site. The examples display local explanations and source links. To preview the hosted charts, open <a href=\"/wp-admin/options-general.php?page=taza-index-charts\">Settings → Taza Index Charts</a>, enable external media and reload this page.</p><!-- /wp:paragraph -->';\nforeach (['pressure','affordability','costs','supply','yield'] as $series) {\n    $body .= '<!-- wp:shortcode -->[taza_index series=\"' . $series . '\" mode=\"image\" credit=\"link\"]<!-- /wp:shortcode -->';\n}\n$id = wp_insert_post(['post_title'=>'Five views of Dubai housing','post_type'=>'page','post_status'=>'publish','post_content'=>$body]);\nif (!$id || is_wp_error($id)) { throw new Exception('Cannot prepare the example page.'); }\nupdate_option('show_on_front', 'page');\nupdate_option('page_on_front', $id);"
+    }
+  ]
+}

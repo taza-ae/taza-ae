@@ -4,6 +4,10 @@ Help readers interpret a Dubai housing or cost-of-living chart without leaving a
 
 [Browse the five studies](https://taza.ae/research/press/sources/#indices) · [Preview the charts outside WordPress](https://taza.ae/research/press/sources/index-embeds.html) · [Source and privacy notes](package/taza-index-charts/readme.txt)
 
+## [Try a temporary WordPress site](https://playground.wordpress.net/?blueprint-url=https%3A%2F%2Fraw.githubusercontent.com%2Ftaza-ae%2Ftaza-ae%2Fmain%2Fexamples%2Fpublish%2Fwordpress%2Fblueprint.json)
+
+This demo opens WordPress Playground in your browser. It installs the [published plugin archive](https://raw.githubusercontent.com/taza-ae/taza-ae/80ca7bedada75b47d4b6f1d8e307ed1733c1448c/examples/publish/downloads/taza-index-charts.zip) in a fresh, disposable site and creates one example page. You will see five local summaries and source links. The sample page explains how to enable hosted charts. The demo does not sign in to or change your own site. [Inspect the demo setup](blueprint.json).
+
 ## Publish a chart
 
 1. Download [taza-index-charts.zip](https://raw.githubusercontent.com/taza-ae/taza-ae/main/examples/publish/downloads/taza-index-charts.zip). Use Plugins → Add New Plugin → Upload Plugin. Activate it. Avoid the automatically generated GitHub source archive.
