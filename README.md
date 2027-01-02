@@ -39,6 +39,17 @@ Choose from **40 charts** with a finding, caveats, source credits and an archive
 
 [Compare Dubai’s coast in 2005 and 2010](https://taza.ae/research/press/coast/) · [Plan a 2027 call across three cities](https://taza.ae/research/press/meetings/)
 
+## [Satellite Field Notes · ten visual investigations](https://taza.ae/research/satellite/field-notes/)
+
+Two maps of Palm Jebel Ali differ by just 2.35 hectares of mapped land. Overlay them and **157.37 hectares** switch between land and sea. See how tides and the choice of years affect the comparison.
+
+<a href="https://taza.ae/research/satellite/palm-redrawn/"><img width="49%" src="https://taza.ae/research/satellite/palm-redrawn/preview.png" alt="Palm Jebel Ali land and water classifications compared in 2022 and 2025"></a>
+<a href="https://taza.ae/research/satellite/dubai-night-pair/"><img width="49%" src="https://taza.ae/research/satellite/dubai-night-pair/preview.png" alt="How the brightest pair of kilometre squares moved from Downtown to Expo and back"></a>
+
+Explore Dubai, Catalonia, Munich and the Western Cape. Every study includes a graphic you can edit, a CSV and a reproducible check.
+
+[Read at Taza Research (taza.ae)](https://taza.ae/research/satellite/field-notes/) · [Code and graphics](https://github.com/taza-ae/satellite-field-notes) · [Browse the tables](https://huggingface.co/datasets/taza-ae/satellite-field-notes) · [Cite the archive](https://doi.org/10.5281/zenodo.25903051)
+
 ## [Satellite labs for editors and teachers](https://taza.ae/research/press/sources/#labs)
 
 What can a map tell you about a place? Try changing a distance, a date or a single connection. Each study includes downloadable charts, source credits, a method and data you can check.
