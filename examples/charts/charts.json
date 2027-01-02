@@ -50,5 +50,18 @@
     "caption": "Taza Research (taza.ae) using USGS Landsat",
     "credit_html": "© 2027 <a href=\"https://taza.ae/open-data/dubai-coastline/#year=2009\">Taza Research (taza.ae)</a> · <a href=\"https://creativecommons.org/licenses/by/4.0/\">CC BY 4.0</a>. Landsat imagery courtesy of the U.S. Geological Survey.",
     "note": "The eight consecutive five-year intervals end in 2024. The full record extends to 2026. The study area extends slightly beyond Dubai. Tides and pixel size can affect small differences."
+  },
+  {
+    "id": "dubai-vegetation-baselines",
+    "topic": "Vegetation",
+    "study": "https://taza.ae/research/press/republish/vegetation-baselines.html",
+    "chart": "https://datawrapper.dwcdn.net/131tm/1/",
+    "river": "https://app.datawrapper.de/river/_/131tm",
+    "flourish": null,
+    "csv": "dubai-vegetation-baselines.csv",
+    "sha256": "de78b9dfa30a43a41b0350fdc96abe8f9543d4ed7ffc2840d7de78fb681150e0",
+    "caption": "Taza Research (taza.ae) using USGS Landsat",
+    "credit_html": "© 2027 <a href=\"https://taza.ae/research/press/republish/vegetation-baselines.html\">Taza Research (taza.ae)</a> · <a href=\"https://creativecommons.org/licenses/by/4.0/\">CC BY 4.0</a>. Landsat imagery courtesy of the U.S. Geological Survey.",
+    "note": "In 42 observed seasons through 2026, the four highest estimates occurred in 2023–2026. Includes desert plants. Excludes Hatta. These are not areas of parks."
   }
 ]
