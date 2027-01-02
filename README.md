@@ -29,7 +29,7 @@ How many [one-bedroom leases](https://taza.ae/research/studies/dubai-rent-by-flo
 
 Choose from **40 charts** with a finding, caveats, source credits and an archived edition. Download a press kit for a dated story. For 25 charts you can also embed an updating iframe.
 
-- **Newsrooms** · [Edit three charts in Datawrapper or Flourish](https://github.com/taza-ae/taza-ae/tree/main/examples/charts), [explore 42 coastlines](https://taza.ae/research/press/republish/dubai-orbit.html) or [compare renewal and moving costs](https://taza.ae/research/press/dubai-rents-2026/moving-cost.html).
+- **Newsrooms** · [Edit four charts in Datawrapper or Flourish](https://github.com/taza-ae/taza-ae/tree/main/examples/charts), [explore 42 coastlines](https://taza.ae/research/press/republish/dubai-orbit.html) or [compare renewal and moving costs](https://taza.ae/research/press/dubai-rents-2026/moving-cost.html).
 - **Publishers** · [Choose an updating chart for your site](https://taza.ae/research/press/sources/index-embeds.html) or [try a working example in CodePen](https://taza.ae/research/press/sources/codepen-starters.html).
 - **Analysts** · [Run a notebook](https://github.com/taza-ae/taza-ae/blob/main/examples/dubai-rent.ipynb) to compare one-bedroom rents by floor area across 49 areas. [Import a table](https://taza.ae/research/press/sources/?study=dubai-rent-by-floor-area) and copy its linked credit in HTML or Markdown.
 - **Developers** · [Add a rental index chart to a website](https://github.com/taza-ae/taza-ae/blob/main/examples/rent-tracker.md) with a single HTML file. [Download the example](https://taza.ae/research/press/sources/taza-rental-pressure-example.zip) or [use the Python exporter](https://github.com/taza-ae/taza-ae/tree/main/examples).

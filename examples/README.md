@@ -32,7 +32,7 @@ Dubai Land Department, [Rent Contracts via Data Dubai](https://data.dubai/en/l/4
 
 ## More tools for publishers
 
-- [Edit three Dubai charts](charts/) with public previews, CSV files, source credits and a JSON directory.
+- [Edit four Dubai charts](charts/) with public previews, CSV files, source credits and a JSON directory.
 - [Compare 42 coastal outlines](orbit/) and export a map for a chosen year.
 - [Calculate the cost of moving](move/) with an offline calculator for Dubai tenants.
 - [Embed five monthly indicators](embed/) or adapt a CodePen starter.

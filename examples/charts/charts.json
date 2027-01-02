@@ -37,5 +37,18 @@
     "caption": "Taza Research (taza.ae) using Dubai Department of Economy and Tourism via DET and WAM",
     "credit_html": "© 2027 <a href=\"https://taza.ae/research/studies/dubai-visitor-series-check/\">Taza Research (taza.ae)</a> · <a href=\"https://creativecommons.org/licenses/by/4.0/\">CC BY 4.0</a> for Taza’s original work. Data from <a href=\"https://www.dubaidet.gov.ae/en/research-and-insights/tourism-performance-report-november-2025\">Dubai Department of Economy and Tourism via DET and WAM</a> · <a href=\"https://www.wam.ae/en/article/bynk1j3-dubai%E2%80%99s-tourism-industry-achieves-third-successive\">December release</a>.",
     "note": "The two boundary rows show the effect of rounding cumulative totals. Only the middle row is the December difference."
+  },
+  {
+    "id": "dubai-coast-five-year",
+    "topic": "Coastal change",
+    "study": "https://taza.ae/open-data/dubai-coastline/#year=2009",
+    "chart": "https://datawrapper.dwcdn.net/kerhV/1/",
+    "river": "https://app.datawrapper.de/river/_/kerhV",
+    "flourish": null,
+    "csv": "dubai-coast-five-year.csv",
+    "sha256": "f173c81896406f18a1630e21517b87f104a837c96c41020d4226e8fb021eec40",
+    "caption": "Taza Research (taza.ae) using USGS Landsat",
+    "credit_html": "© 2027 <a href=\"https://taza.ae/open-data/dubai-coastline/#year=2009\">Taza Research (taza.ae)</a> · <a href=\"https://creativecommons.org/licenses/by/4.0/\">CC BY 4.0</a>. Landsat imagery courtesy of the U.S. Geological Survey.",
+    "note": "The eight consecutive five-year intervals end in 2024. The full record extends to 2026. The study area extends slightly beyond Dubai. Tides and pixel size can affect small differences."
   }
 ]

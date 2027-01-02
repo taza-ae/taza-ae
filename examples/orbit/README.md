@@ -6,6 +6,8 @@
 
 [![Annual outlines of the Dubai coast and estimated net land gain since 1984. Landsat measures 80.03 square kilometres in 2026 and Sentinel-2 measures 67.97.](dubai-orbit.svg)](https://taza.ae/open-data/dubai-coastline/#year=2026)
 
+[View the five-year comparison](https://datawrapper.dwcdn.net/kerhV/1/) · [Adapt it on Datawrapper River](https://app.datawrapper.de/river/_/kerhV) · [Download the plotted values](../charts/dubai-coast-five-year.csv)
+
 ## Use this in a story
 
 Open `dubai-orbit.html` locally or put it on your own site. It is a single file. All 42 coastlines, dates, values, styles and code are inside. The controls work without cookies, network requests or API keys. For example, add `#year=2009` to show the last year in the largest five-year gain.
