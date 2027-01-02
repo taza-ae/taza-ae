@@ -1,0 +1,479 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<title>Dubai school breaks · Family leave &amp; camp calculator | Taza Research</title>
+<meta name="description" content="Compare parents’ workweeks, mark leave on a Dubai school calendar and see how many days still need care. Estimate camp fees for one or more children.">
+<link rel="canonical" href="https://taza.ae/research/press/republish/family-calendar.html">
+<meta property="og:title" content="Same leave, five fewer camp days? Plan a Dubai school break">
+<meta property="og:description" content="Try two leave patterns across the 2027 summer gap or build a plan for your own school dates.">
+<meta property="og:url" content="https://taza.ae/research/press/republish/family-calendar.html">
+<meta property="og:type" content="website">
+<style>
+*{box-sizing:border-box}
+:root{--ink:#0e2a33;--sea:#006d65;--dim:#45616b;--line:#d5dedf;--red:#a63d1b;--soft:#f3f6f5}
+body{margin:0;background:#f7f8f6;color:var(--ink);font:16px/1.45 -apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif;font-variant-numeric:tabular-nums;overflow-wrap:anywhere}
+[hidden]{display:none!important}
+.wrap{width:min(94%,1160px);margin:auto}
+header,footer{background:var(--ink);color:white}
+nav,.row,.tools,footer .wrap{display:flex;align-items:center;flex-wrap:wrap;gap:12px}
+nav{min-height:72px;gap:18px}
+a{color:var(--sea);text-underline-offset:3px}
+header a,footer a{color:white;text-decoration:none}a:hover{text-decoration:underline}
+.brand{display:flex;align-items:center;gap:8px;font-size:32px;font-weight:800;letter-spacing:-1.5px}
+.brand b{color:#ff7146}
+.brand svg{height:43px;width:43px}
+nav a:nth-child(2){margin-right:auto;padding-left:18px;border-left:1px solid #74888b;font-size:18px;font-weight:600}
+nav a:last-child{font-size:14px}
+h1,h2,h3,p,fieldset{margin:0}
+.intro{margin:35px 0 22px}
+.tag{font-size:12px;font-weight:750;letter-spacing:.12em;text-transform:uppercase;color:var(--sea)}
+h1,h2,.value{font:normal clamp(36px,4.65vw,58px)/1.05 Georgia,serif;text-wrap:balance;letter-spacing:-.04em}
+h1{margin:9px 0 13px}
+h2{font-size:30px}
+h3{font-size:17px}
+.intro p:last-child{font-size:18px;color:var(--dim);max-width:790px}
+.row{justify-content:space-between}
+fieldset{padding:0;min-width:0;border:0}
+label,legend{font-size:15px;font-weight:650}
+legend{padding:0}
+select,input,textarea,button{font:inherit;font-size:16px;border:1px solid #9bafb1;border-radius:6px;min-width:0;color:var(--ink);background:white}
+button,select,input{min-height:44px;padding:7px 10px}
+button{font-weight:650;font-size:14px;cursor:pointer}
+input,select,textarea{display:block;width:100%;margin-top:5px}
+textarea{font:14px/1.4 monospace;padding:10px}
+button:hover{border-color:var(--sea);box-shadow:0 0 0 1px var(--sea)}
+button.primary,.paint button[aria-pressed=true]{color:white;background:var(--sea);border-color:var(--sea)}
+:focus-visible{outline:3px solid #c25013;outline-offset:2px}
+.small,small,.note{font-size:14px;color:var(--dim)}
+.pair{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:12px}
+.panel,.introbox{background:white;padding:22px;border:1px solid var(--line);border-radius:11px;min-width:0}
+.introbox{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:center;gap:12px 24px}
+.introbox select{font-weight:600}
+.work{display:grid;grid-template-columns:minmax(310px,36%) minmax(0,1fr);gap:18px;margin-top:18px;align-items:start}
+.panel>*+*,.options>*+*{margin-top:14px}
+.rule{padding-top:16px;border-top:1px solid var(--line)}
+.week,.grid{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:5px}
+.week{margin-top:6px}
+.week button{padding:0;background:var(--soft);font-size:14px;border-color:var(--line)}
+.week button[aria-pressed=true]{background:var(--ink);color:white;border-color:var(--ink)}
+.note{border-left:3px solid var(--sea);padding-left:12px}
+.summary{background:var(--ink);color:white;padding:20px;border-radius:9px}
+.total{display:grid;grid-template-columns:1fr 1fr 1.45fr;gap:12px}
+.total span{font-size:14px;display:block;color:#c4d8df}
+.value{font-size:clamp(27px,3.1vw,44px);display:block;margin-top:5px}
+.value em{font:600 14px/1 system-ui;color:#b8dcd8;letter-spacing:0}
+#lost.alert{color:#ffab86}
+.track{display:flex;gap:0;height:10px;border-radius:5px;overflow:hidden;margin:16px 0 10px}
+.track i:nth-child(1){background:#aec2c7}.track i:nth-child(2){background:#7bd7ba}.track i:nth-child(3){background:#8ab8f4}.track i:nth-child(4){background:#ff9268}
+.summary p{font-size:14px}
+#detail{color:#c5dbdd;margin-top:7px}
+#error,#costerror{color:var(--red);font-weight:600}
+.paint{gap:6px}
+.paint button{font-size:14px}
+.grid{text-align:center}
+.grid .dow{font-weight:700;color:var(--dim);font-size:13px}
+.grid button{padding:6px 0;min-height:55px;font-size:16px;line-height:1.2;border:1px solid transparent}
+.grid button span{display:block;font-size:12px;margin-top:4px;font-weight:550}
+.grid .off{background:#f0f3f4;color:#506572;cursor:default}
+.grid .leave{background:#d3f1e7;color:#005c4f}
+.grid .camp{background:#e1eefa;color:#164677}
+.grid .gap{background:#ffe4d6;color:#923515}
+.grid button[aria-pressed=true]{border-color:currentColor;box-shadow:inset 0 0 0 1px currentColor}
+.month{grid-column:1/-1;text-align:left;font-weight:700;font-size:16px;border-bottom:1px solid var(--line);padding:8px 0}
+#fees,.below{margin:18px 0}
+.below{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+#graphic{display:block;width:100%;height:auto;border:1px solid var(--line);border-radius:5px}
+details summary{cursor:pointer;color:var(--sea);font-weight:650}
+details p{margin-top:10px}
+footer .wrap{min-height:82px;justify-content:space-between;padding-block:16px;font-size:14px}
+.compact #reuse,.compact footer,.compact nav a:last-child,.compact .intro p{display:none}
+.compact .intro{margin:16px 0}
+.compact h1{font-size:29px}
+.options label{display:block}
+#custom{grid-column:1/-1}
+#missing{padding:10px 12px;background:#fff0e8;color:#863512;border-left:3px solid #c95733}
+#quick{display:none}
+#house,#plan{scroll-margin-top:80px}
+@media(min-width:861px) and (min-height:900px){.options{position:sticky;top:12px}}
+@media(max-width:860px){
+ #quick{display:flex;align-items:center;justify-content:space-between;gap:8px;position:sticky;top:0;z-index:3;padding:6px 9px;margin-top:12px;background:var(--ink);color:white;border-radius:7px;font-size:14px}
+ #quick a{color:white;min-height:42px;display:inline-flex;align-items:center}
+ #quick a:last-child{padding-inline-start:9px;border-left:1px solid #6b7f83}
+ #quick span{flex:1;font-weight:700}
+}
+@media(max-width:370px){#quick{font-size:13px}}
+@media print{#quick{display:none!important}}
+.compact .introbox{margin-top:14px}
+.compact nav{min-height:52px}
+@media(max-width:860px){
+ .work,.below,.introbox{grid-template-columns:minmax(0,1fr)}
+ .work,.below{gap:12px}
+ .options{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+ .options>*+*{margin:0}
+ .wide{grid-column:1/-1}
+}
+@media(max-width:630px){
+ .wrap{width:94%}
+ .panel,.introbox,.summary{padding:14px}
+ .intro{margin:24px 0 18px}
+ .intro p:last-child{font-size:16px}
+ nav{min-height:60px;gap:10px}
+ .brand{font-size:26px;gap:3px}.brand svg{height:34px;width:34px}
+ nav a:nth-child(2){font-size:16px;padding-left:10px}
+ nav a:last-child{display:none}
+ .options{display:block}.options>*+*{margin-top:13px}
+ .tools,.week,.grid,.pair{gap:5px}
+ .grid button{font-size:15px}
+ .grid button span{font-size:11px}
+ .total{grid-template-columns:1fr 1fr}
+ .total div:last-child{grid-column:1/-1;border-top:1px solid #57757e;padding-top:10px;display:flex;justify-content:space-between;align-items:center;gap:6px;flex-wrap:wrap}
+ .total div:last-child .value{margin-top:0}
+ .paint button{font-size:13px;padding:6px 8px}
+ .pair input[type=date]{width:100%;padding-inline:2px;font-size:14px}
+}
+@media print{
+ body{background:white;font-size:11pt}
+ nav a:last-child,.intro,.paint,.tools,.below,footer,#prompt,button#clear{display:none!important}
+ .grid button{border:1px solid #aaa;min-height:40px;padding:1px}
+ .summary{background:white;border:1px solid #666}
+ .summary,.summary *{color:black!important}
+ .work{display:block}.panel{margin:0;padding:9px}
+ .work>.panel+section{break-before:page}
+ button{print-color-adjust:exact}
+}
+</style>
+</head>
+<body>
+<header><nav class="wrap" aria-label="Taza">
+<a class="brand" href="https://taza.ae/" aria-label="Taza home"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200"><rect width="200" height="200" fill="#0E2A33"/><g transform="translate(28.00 25.84) scale(0.72)"><g fill="none" stroke="#E4572E" stroke-width="19" stroke-linecap="round"><path d="M68 116C58 146 28 142 25 164C23 181 45 184 45 169"/><path d="M88 126C87 152 64 160 66 179C68 192 85 189 82 178"/><path d="M132 116C142 146 172 142 175 164C177 181 155 184 155 169"/><path d="M112 126C113 152 136 160 134 179C132 192 115 189 118 178"/></g><circle cx="100" cy="80" r="56" fill="#E4572E"/><path d="M45 60Q100 40 155 60L158 80Q100 61 42 80Z" fill="#FFFFFF"/><ellipse cx="79" cy="101" rx="12" ry="12.5" fill="#FFF3E6"/><ellipse cx="121" cy="101" rx="12" ry="12.5" fill="#FFF3E6"/><rect x="71" y="98" width="16" height="7" rx="3.5" fill="#0E2A33"/><rect x="113" y="98" width="16" height="7" rx="3.5" fill="#0E2A33"/><path d="M89 120Q100 128 111 120" fill="none" stroke="#0E2A33" stroke-width="4" stroke-linecap="round"/></g></svg><span>taza.<b>ae</b></span></a>
+<a href="https://taza.ae/research/">Research</a>
+<a href="https://taza.ae/research/studies/dubai-school-break-workdays/">Study &amp; data ↗</a>
+</nav></header>
+<main class="wrap">
+<div class="intro">
+<p class="tag">Dubai &nbsp; / &nbsp; Family calendar</p>
+<h1>Who’s home for the school holidays?</h1>
+<p>What if two parents took their weeks off one after the other? For one child at an illustrative AED 150 a day, the difference could be AED 750 in summer camp fees.</p>
+</div>
+<noscript>Turn on JavaScript to compare your plans. The <a href="https://taza.ae/research/studies/dubai-school-break-workdays/">school calendar study</a> includes workday totals without the calculator.</noscript>
+<div id="app" hidden>
+<section class="introbox" aria-label="Choose a break">
+<div><label for="preset">School break · choose by school year start</label><select id="preset"></select></div>
+<div class="demo"><p class="tag">Load summer 2027 example</p><div class="tools" style="margin-top:5px"><button id="together">Same week</button><button id="apart">Separate weeks</button></div><small>Replaces your inputs.</small></div>
+<div id="custom" class="pair" hidden><label>First day off<input id="start" type="date" min="2000-01-01" max="2099-12-31"></label><label>Back to school<input id="end" type="date" min="2000-01-01" max="2099-12-31"></label></div>
+<p class="small wide" id="scope" style="grid-column:1/-1"></p>
+<p id="error" role="alert" class="wide" hidden></p>
+</section>
+<div id="quick"><span id="running"></span><a href="#house">Settings</a><a href="#plan">Plan</a></div>
+<div class="work">
+<section id="house" class="panel options" aria-labelledby="adults">
+<h2 class="wide" id="adults">Your household</h2>
+<label class="wide">Adults available to cover a day<select id="people"><option value="2">Two adults</option><option value="1">One adult</option></select></label>
+<p class="small wide">Select regular working days for each adult. A non-working adult can cover the whole day in this model.</p>
+<fieldset><legend>Adult A works</legend><div class="week" id="a"></div></fieldset>
+<fieldset id="bf"><legend>Adult B works</legend><div class="week" id="b"></div></fieldset>
+<h3 class="rule wide">Camp arrangements</h3>
+<fieldset><legend>Days the camp opens</legend><div class="week" id="c"></div></fieldset>
+<p class="small">Use a quote from your camp. The example rate is illustrative.</p>
+<div class="pair wide"><label>Children<input id="kids" type="number" min="1" max="20" step="1" autocomplete="off" value="1"></label><label>AED per child / day<input id="price" type="text" inputmode="decimal" autocomplete="off" value="150"></label></div>
+<label class="wide">Daily extras for the whole family, AED<input id="extra" inputmode="decimal" autocomplete="off" value="0"></label>
+<p class="small wide" id="costerror" role="alert" hidden></p>
+<p class="small note wide">For example, enter a daily return taxi fare once. Weekly packages, partial shifts and costs on days without camp are excluded.</p>
+</section>
+<section id="plan" class="panel" aria-labelledby="title">
+<div class="row"><h2 id="title">Your cover plan</h2><button id="clear">Clear marked dates</button></div>
+<div class="summary" id="summary" role="status" aria-atomic="true">
+<div class="total">
+<div><span>Camp days</span><strong class="value" id="paid"></strong></div>
+<div><span>Still need care</span><strong class="value" id="lost"></strong></div>
+<div><span>Camp estimate</span><strong class="value"><em>AED</em> <span id="total" style="display:inline;font:inherit;color:inherit"></span></strong></div>
+</div>
+<div class="track" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+<p id="line"></p><p id="detail"></p>
+</div>
+<p id="fit" class="note"></p>
+<details id="missing" hidden><summary id="gaps"></summary><p id="gapdays"></p></details>
+<div class="tools paint" id="paint" role="group" aria-label="Mark or remove a date"></div>
+<p id="prompt" class="small">Choose a marker, then tap a date. Tap again to undo. Grey dates already have an adult off. Use ‘Other care’ for a relative or a confirmed holiday. This replaces A and B marks on that date. Changing the break clears all marks.</p>
+<div class="grid" id="days" aria-label="Break dates" role="group"></div>
+<div class="tools"><button class="primary" id="download">Save private CSV</button><button id="print">Print plan</button></div>
+<p class="small">Your CSV and printout include private dates. The planner sends no entries to Taza. Reloading resets the example.</p>
+</section>
+</div>
+</div>
+<div class="below">
+<section class="panel">
+<h2>Which dates count?</h2>
+<p>On the Ministry calendar, the summer gap starts the day after the final school day. Every window includes weekends through the day before pupils return. No public holidays are subtracted automatically. The two Dubai April-cycle windows have confirmed endpoints. For other breaks, enter your school’s own dates.</p>
+<p class="small">Dates checked 2 January 2027 against <a href="https://web.khda.gov.ae/en/Resources/academic-calendar-dubai-private-schools">KHDA</a> and the <a href="https://www.wam.ae/en/article/byvw45d-ministry-education-sets-three-year-academic">Ministry plan reported by WAM</a>. Check your school’s approved calendar, camp opening dates and work rota before booking.</p>
+<details><summary>How the estimate works</summary>
+<p>We count dates when all selected adults work. Leave or other care covers a date once, even if both adults take leave. On each remaining day we assume all children attend an open camp at a flat rate. Dates labelled Gap have neither adult cover nor camp. Full-day availability and one camp schedule for all children are assumptions. Leave, transport time and backup care are not priced.</p>
+<p>Changing workdays temporarily hides marks on covered dates. Switching the schedule back restores them. Changing the break or its dates clears all marks. Loading an example resets all inputs.</p>
+</details>
+<p><a href="https://taza.ae/research/studies/dubai-school-break-workdays/">Study and workday tables ↗</a> · <a href="https://github.com/taza-ae/dubai-school-break-workdays">Data on GitHub</a> · <a href="https://doi.org/10.5281/zenodo.25896028">Zenodo</a></p>
+</section>
+<section class="panel" id="reuse">
+<h2>For editors</h2>
+<svg xmlns="http://www.w3.org/2000/svg" id="graphic" viewBox="0 0 1200 675" width="1200" height="675" role="img" aria-labelledby="graphTitle graphDesc">
+<title id="graphTitle">Dubai, summer 2027. Five fewer camp days with separate weeks off.</title>
+<desc id="graphDesc">Both adults work Monday to Friday. Of 40 weekdays, 35 would need camp with one shared week of leave. Taking two separate weeks cuts the total to 30. At AED 150 a day for one child, that would save AED 750.</desc>
+<rect width="1200" height="675" fill="#fff"/>
+<rect width="1200" height="82" fill="#0e2a33"/>
+<g transform="translate(37 10) scale(.31)"><rect width="200" height="200" fill="#0E2A33"/><g transform="translate(28.00 25.84) scale(0.72)"><g fill="none" stroke="#E4572E" stroke-width="19" stroke-linecap="round"><path d="M68 116C58 146 28 142 25 164C23 181 45 184 45 169"/><path d="M88 126C87 152 64 160 66 179C68 192 85 189 82 178"/><path d="M132 116C142 146 172 142 175 164C177 181 155 184 155 169"/><path d="M112 126C113 152 136 160 134 179C132 192 115 189 118 178"/></g><circle cx="100" cy="80" r="56" fill="#E4572E"/><path d="M45 60Q100 40 155 60L158 80Q100 61 42 80Z" fill="#FFFFFF"/><ellipse cx="79" cy="101" rx="12" ry="12.5" fill="#FFF3E6"/><ellipse cx="121" cy="101" rx="12" ry="12.5" fill="#FFF3E6"/><rect x="71" y="98" width="16" height="7" rx="3.5" fill="#0E2A33"/><rect x="113" y="98" width="16" height="7" rx="3.5" fill="#0E2A33"/><path d="M89 120Q100 128 111 120" fill="none" stroke="#0E2A33" stroke-width="4" stroke-linecap="round"/></g></g>
+<g font-family="Arial,Helvetica,sans-serif" fill="#0e2a33">
+<text x="104" y="56" font-size="48" letter-spacing="-2.5" font-weight="bold" fill="#fff">taza.<tspan fill="#ff7146">ae</tspan></text>
+<path d="M290 17V65" stroke="#657984" stroke-width="2"/>
+<text x="316" y="52" font-size="30" font-weight="bold" fill="#fff">Taza Research</text>
+<text x="1152" y="50" text-anchor="end" fill="#c5e1df" font-size="23" font-weight="bold" letter-spacing="2">DUBAI   /   SUMMER 2027</text>
+<text x="48" y="154" font-size="49" letter-spacing="-1.3" font-weight="bold">Same leave, five fewer camp days</text>
+<text x="50" y="205" font-size="29" fill="#425e69">Two adults each take five days off during a 40-weekday school break.</text>
+<rect x="290" y="245" width="640" height="44" rx="6" fill="#deeceb"/>
+<rect x="290" y="245" width="560" height="44" rx="6" fill="#00766e"/>
+<rect x="290" y="322" width="640" height="44" rx="6" fill="#deeceb"/>
+<rect x="290" y="322" width="480" height="44" rx="6" fill="#00766e"/>
+<g font-size="29" font-weight="bold">
+<text x="50" y="278">Same week</text><text x="50" y="355">Separate weeks</text>
+<text x="1151" y="278" text-anchor="end">35 camp days</text><text x="1151" y="355" text-anchor="end">30 camp days</text>
+</g>
+<rect x="49" y="403" width="1102" height="108" rx="11" fill="#edf5f3"/>
+<text x="75" y="447" font-size="32" font-weight="bold" fill="#00675e">AED 750 less for one child</text>
+<text x="75" y="487" font-size="27">At an illustrative AED 150 a day, the bill drops from AED 5,250 to AED 4,500.</text>
+<g font-size="22.5" fill="#425e69">
+<text x="50" y="554">Assumes Monday to Friday work and camp, with no other days off or childcare.</text>
+<text x="50" y="587">3 July to 29 August. Excludes Indian, Bangladeshi and Pakistani curricula.</text>
+<path d="M50 611H1150" stroke="#c0d1d1" stroke-width="2"/>
+<text x="50" y="651" font-weight="bold">Taza Research · UAE Ministry of Education dates via WAM</text>
+<text x="1150" y="651" text-anchor="end" font-weight="bold">taza.ae/research/</text>
+</g>
+</g>
+</svg>
+
+<p class="small">Use this example for one child or embed the calculator. The link, chart and HTML exclude all personal entries. Include the caption with the chart.</p>
+<div class="tools" id="share" hidden><button id="link">Copy link</button><button id="caption">Copy caption</button><button id="embed">Copy embed</button><button id="credit">HTML credit</button><button id="table">Copy HTML table</button><button class="primary" id="png">Save chart PNG</button></div>
+<p id="feedback" class="small" role="status"></p>
+<label id="manual" hidden>Copy this public example<textarea rows="5" id="copy" readonly></textarea></label>
+<a href="https://taza.ae/research/press/republish/family-calendar.html">Taza Research · Dubai family calendar</a>
+</section>
+</div>
+</main>
+<footer><div class="wrap"><a href="https://taza.ae/">taza.ae</a><span>Made with ♥ in Dubai</span><a href="https://taza.ae/research/press/republish/">Republish Taza research ↗</a></div></footer>
+<script>
+(function(){
+'use strict';
+const windows=[["apr-26-summer", "Summer 2026", "April", "2026-07-06", "2026-08-31", "break", "KHDA"], ["sep-26-oct", "October 2026", "September", "2026-10-12", "2026-10-19", "midterm", "KHDA"], ["sep-26-winter", "Winter 2026/27", "September", "2026-12-14", "2027-01-04", "break", "KHDA"], ["apr-26-winter", "Winter 2026/27", "April", "2026-12-14", "2027-01-04", "break", "KHDA"], ["sep-27-spring", "Spring 2027", "September", "2027-04-05", "2027-04-12", "break", "KHDA"], ["sep-27-summer", "Summer 2027", "September", "2027-07-03", "2027-08-30", "gap", "MOE"], ["sep-27-oct", "October 2027", "September", "2027-10-11", "2027-10-18", "midterm", "MOE"], ["sep-27-winter", "Winter 2027/28", "September", "2027-12-13", "2028-01-03", "break", "MOE"], ["sep-28-spring", "Spring 2028", "September", "2028-03-27", "2028-04-03", "break", "MOE"], ["sep-28-summer", "Summer 2028", "September", "2028-07-01", "2028-08-28", "gap", "MOE"], ["sep-28-oct", "October 2028", "September", "2028-10-16", "2028-10-23", "midterm", "MOE"], ["sep-28-winter", "Winter 2028/29", "September", "2028-12-11", "2029-01-02", "break", "MOE"], ["sep-29-spring", "Spring 2029", "September", "2029-03-26", "2029-04-02", "break", "MOE"]];
+const DAY=86400000, defaultID='sep-27-summer', $=id=>document.getElementById(id);
+const iso=n=>new Date(n).toISOString().slice(0,10);
+const fmt=(n,opt)=>new Date(n).toLocaleDateString('en-GB',{timeZone:'UTC',...opt});
+const date=n=>fmt(n,{day:'numeric',month:'short',year:'numeric'});
+function parse(s){
+ if(!/^20\d\d-\d\d-\d\d$/.test(s))return NaN;
+ const ms=Date.parse(s+'T00:00:00Z');
+ return Number.isFinite(ms)&&iso(ms)===s?ms:NaN;
+}
+function el(tag,text,cls){
+ const node=document.createElement(tag);
+ if(text!=null)node.textContent=text;
+ if(cls)node.className=cls;
+ return node;
+}
+function put(id,value){$(id).textContent=value}
+const pressed=(btn,v)=>btn.setAttribute('aria-pressed',String(Boolean(v)));
+const weekdays=['Mon','Tue','Wed','Thu','Fri','Sat','Sun'];
+const money=n=>(n/100).toLocaleString('en-GB',{minimumFractionDigits:n%100?2:0,maximumFractionDigits:2});
+function cents(id){
+ const v=$(id).value.trim();
+ if(!/^[0-9]{1,5}(?:\.[0-9]{1,2})?$/.test(v))return null;
+ return Math.round(Number(v)*100);
+}
+const modes={a:'A off',b:'B off',care:'Other care',closed:'Camp closed'};
+let marker='a', marks=new Map(), schedule={}, plan=[], rate=null;
+const demo=$('preset');
+for(const cycle of ['September','April']){
+ const group=el('optgroup');group.label='School year starts in '+cycle;
+ for(const [id,name,c]of windows.filter(w=>w[2]===cycle)){
+  const opt=el('option',name+' · '+c+' start');opt.value=id;group.append(opt);
+ }
+ demo.append(group);
+}
+demo.append(new Option('My school’s own dates','custom'));
+for(const id of ['a','b','c']){
+ weekdays.forEach((name,index)=>{
+  const b=el('button',name);
+  b.addEventListener('click',()=>{schedule[id][index]=!schedule[id][index];draw()});
+  $(id).append(b);
+ });
+}
+for(const [id,name]of Object.entries(modes)){
+ const b=el('button',name);
+ b.id='mark-'+id;
+ b.onclick=()=>{marker=id;draw()};
+ $('paint').append(b);
+}
+function toggle(day){
+ const m=marks.get(day)||{};
+ if(m[marker])delete m[marker];
+ else{
+  if(marker==='a'||marker==='b')delete m.care;
+  if(marker==='care'){delete m.a;delete m.b}
+  m[marker]=true;
+ }
+ marks.set(day,m);
+}
+function example(two){
+ demo.value=defaultID;$('people').value='2';
+ $('kids').value='1';$('price').value='150';$('extra').value='0';
+ marker='a';marks.clear();
+ for(const k of ['a','b','c'])schedule[k]=[1,1,1,1,1,0,0];
+ for(let i=0;i<5;i++){
+  marks.set(iso(Date.UTC(2027,6,5+i)),two?{a:true}:{a:true,b:true});
+  if(two)marks.set(iso(Date.UTC(2027,6,12+i)),{b:true});
+ }
+ draw();
+}
+function draw(){
+ const two=$('people').value==='2';
+ $('bf').hidden=$('mark-b').hidden=!two;
+ if(!two&&marker==='b')marker='a';
+ for(const k of ['a','b','c'])Array.from($(k).children).forEach((btn,i)=>pressed(btn,schedule[k][i]));
+ for(const k of Object.keys(modes))pressed($('mark-'+k),marker===k);
+ const row=windows.find(r=>r[0]===demo.value);
+ $('custom').hidden=!!row;
+ const start=parse(row?row[3]:$('start').value),end=parse(row?row[4]:$('end').value);
+ const valid=end>start&&(end-start)<=92*DAY;
+ $('error').hidden=valid;
+ $('days').replaceChildren();
+ for(const id of ['days','prompt','summary','fit','paint','print','download','clear','missing'])$(id).hidden=!valid;
+ $('costerror').hidden=true;
+ plan=[];rate=null;
+ if(!valid){
+  put('running','Check the dates');
+  put('error','Choose a return after the first day off, up to 92 days later. Use years from 2000 to 2099.');
+  put('scope','Enter the first day off and the first day back in class.');
+  return;
+ }
+ const scope=!row?'Your dates only.':row[6]==='KHDA'?'KHDA · Dubai private schools.':'Ministry calendar. Excludes Indian, Bangladeshi and Pakistani curricula.';
+ put('scope',date(start)+' – '+date(end-DAY)+' · Back in class '+date(end)+'. '+scope+(row&&row[5]==='midterm'?' Ministry curriculum only. Other schools may split this break.':''));
+ const kids=/^([1-9]|1[0-9]|20)$/.test($('kids').value)?Number($('kids').value):null;
+ const price=cents('price'),extra=cents('extra');
+ for(const [id,n]of [['kids',kids],['price',price],['extra',extra]])$(id).setAttribute('aria-invalid',String(n===null));
+ if(kids===null||price===null||extra===null){
+  $('costerror').hidden=false;put('costerror','Enter 1 to 20 children and amounts from 0 to 99999.99. Use a decimal point and no commas.');
+ }else rate=kids*price+extra;
+ $('download').disabled=rate===null;
+ $('download').title=rate===null?'Correct the costs to export the plan':'';
+ const counts={camp:0,leave:0,gap:0,off:0};
+ let both=0,aLeave=0,bLeave=0,helpers=0;
+ const grid=$('days');
+ for(let t=start;t<end;t+=DAY){
+  const d=new Date(t),wd=(d.getUTCDay()+6)%7;
+  if(t===start||d.getUTCDate()===1){
+   grid.append(el('div',fmt(t,{month:'long',year:'numeric'}),'month'));
+   for(const n of weekdays)grid.append(el('div',n,'dow'));
+   for(let j=0;j<wd;j++){const pad=el('div');pad.setAttribute('aria-hidden','true');grid.append(pad)}
+  }
+  const id=iso(t),m=marks.get(id)||{},a=!!schedule.a[wd],b=two&&!!schedule.b[wd],need=a&&(!two||b);
+  const av=need&&!!m.a,bv=need&&two&&!!m.b,help=need&&!!m.care,open=!!schedule.c[wd]&&!m.closed;
+  const bucket=!need?'off':(av||bv||help)?'leave':open?'camp':'gap';
+  const text=!need?'Off':help?'Help':av&&bv?'A+B':av?'A':bv?'B':open?'Camp':'Gap';
+  const desc=!need?'Adult off work':help?'Other care':av&&bv?'Both adults off':av?'A off':bv?'B off':open?'Camp assumed':'Care still needed';
+  counts[bucket]++;
+  if(av)aLeave++;if(bv)bLeave++;if(av&&bv)both++;if(help)helpers++;
+  plan.push([id,weekdays[wd],Number(a),two?Number(b):'',Number(av),two?Number(bv):'',Number(help),Number(open),desc,bucket==='camp'&&rate!==null?(rate/100).toFixed(2):'0.00']);
+  const cell=el('button',String(d.getUTCDate()),bucket);
+  cell.append(el('span',text));cell.dataset.day=id;
+  const extraInfo=m.closed&&need?', camp closure marked':'';
+  cell.setAttribute('aria-label',weekdays[wd]+' '+date(t)+', '+desc+extraInfo+(need?', toggle '+modes[marker]:''));
+  cell.disabled=!need;
+  if(need)pressed(cell,!!m[marker]);
+  cell.onclick=()=>{
+   toggle(id);
+   draw();
+   const next=grid.querySelector('[data-day="'+id+'"]');
+   if(next)next.focus({preventScroll:true});
+  };
+  grid.append(cell);
+ }
+ const n=plan.length,work=n-counts.off;
+ put('paid',counts.camp);put('lost',counts.gap);$('lost').classList.toggle('alert',!!counts.gap);
+ put('total',rate===null?'—':money(rate*counts.camp));
+ document.querySelectorAll('.track i').forEach((cell,i)=>{cell.style.width=[counts.off,counts.leave,counts.camp,counts.gap][i]*100/n+'%'});
+ put('line',n+' days · '+counts.off+' already off · '+counts.leave+' covered by you or helpers · '+counts.camp+' camp · '+counts.gap+' still open');
+ put('detail',work+(two?' shared workdays':' workdays')+' · A off '+aLeave+(two?' · B off '+bLeave+' · Both off '+both:'')+' · Other care '+helpers);
+ const shift=Math.min(both,counts.camp);
+ put('running',counts.camp+' camp '+(counts.camp===1?'day':'days')+(rate!==null?' · AED '+money(rate*counts.camp):' · Check costs')+(counts.gap?' · '+counts.gap+' open':''));
+ $('missing').hidden=!counts.gap;
+ put('gaps','Dates without care ('+counts.gap+')');
+ put('gapdays',plan.filter(x=>x[8]==='Care still needed').map(x=>x[1]+' '+date(parse(x[0]))).join(' · '));
+ let tip='';
+ if(shift>0&&rate>0){
+  tip='Moving one adult’s leave from '+shift+' shared '+(shift===1?'day':'days')+' to '+shift+' camp '+(shift===1?'day':'days')+' could cut the estimate by '+'AED '+money(rate*shift)+'.';
+ }else if(rate!==null)tip=counts.camp+' camp '+(counts.camp===1?'day':'days')+' × AED '+money(rate)+' per family day = AED '+money(rate*counts.camp)+'.';
+ if(counts.gap)tip+=' Days marked Gap are unpriced.';
+ put('fit',tip.trim());$('fit').hidden=!tip.trim();
+}
+demo.addEventListener('change',()=>{
+ marks.clear();
+ if(demo.value==='custom'&&plan.length){$('start').value=plan[0][0];$('end').value=iso(parse(plan[plan.length-1][0])+DAY)}
+ draw();
+});
+for(const id of ['start','end'])$(id).oninput=()=>{marks.clear();draw()};
+for(const id of ['kids','price','extra'])$(id).oninput=draw;
+$('people').onchange=draw;
+$('together').onclick=()=>example(false);
+$('apart').onclick=()=>example(true);
+$('clear').onclick=()=>{marks.clear();draw()};
+$('print').onclick=()=>window.print();
+$('download').onclick=()=>{
+ if(!plan.length||rate===null)return;
+ const csv=['date,weekday,a_scheduled,b_scheduled,a_off_on_joint_workday,b_off_on_joint_workday,other_care,camp_open,cover,camp_estimate_aed',...plan.map(x=>x.join(','))].join('\r\n')+'\r\n';
+ const link=el('a');
+ link.download='family-calendar.csv';
+ link.href=URL.createObjectURL(new Blob([csv],{type:'text/csv;charset=utf-8'}));
+ link.click();setTimeout(()=>URL.revokeObjectURL(link.href),2500);
+};
+const page=document.querySelector('link[rel=canonical]').href;
+const credit='<a href="'+page+'">Dubai family calendar</a> by <a href="https://taza.ae/">Taza Research</a>, using KHDA and UAE Ministry of Education dates.';
+const share={
+ link:page,credit,
+ caption:'Dubai’s 2027 summer gap on the UAE Ministry calendar spans 40 weekdays. With two Monday-to-Friday workers each taking a week off, a family could need 35 days of weekday camp if leave overlaps, or 30 if taken separately. Assumes no other time off or care. The calendar excludes Indian, Bangladeshi and Pakistani curricula. The example rate is AED 150 per child per day. Taza Research (taza.ae), using UAE Ministry of Education dates. '+page,
+ table:'<figure><table><caption>Dubai school break, 3 July to 29 August 2027</caption><thead><tr><th scope="col">Leave pattern</th><th scope="col">Camp days</th><th scope="col">Camp fees (AED)</th></tr></thead><tbody><tr><th scope="row">Same week</th><td>35</td><td>5,250</td></tr><tr><th scope="row">Separate weeks</th><td>30</td><td>4,500</td></tr></tbody></table><figcaption>One child at an illustrative AED 150 per day. Two adults work Monday to Friday and each takes a week off. Assumes weekday camp, no other days off or care. The Ministry calendar excludes Indian, Bangladeshi and Pakistani curricula. '+credit+'</figcaption></figure>',
+ embed:'<iframe title="Dubai school break and camp calculator" src="'+page+'#embed" width="100%" height="900" style="border:0" loading="lazy" referrerpolicy="no-referrer"></iframe>\n<p>'+credit+'</p>'
+};
+for(const [key,value]of Object.entries(share))$(key).onclick=async()=>{
+ $('manual').hidden=true;
+ try{
+  await navigator.clipboard.writeText(value);
+  put('feedback','Copied the public '+(key==='credit'?'HTML credit':key)+'. No personal entries included.');
+ }catch{
+  $('manual').hidden=false;
+  $('copy').value=value;$('copy').focus();$('copy').select();
+  put('feedback','Select and copy the text below.');
+ }
+};
+$('png').onclick=async()=>{
+ const file=new Blob([new XMLSerializer().serializeToString($('graphic'))],{type:'image/svg+xml;charset=utf-8'});
+ const src=URL.createObjectURL(file);
+ try{
+  const image=new Image();image.src=src;await image.decode();
+  const canvas=el('canvas');canvas.width=1200;canvas.height=675;
+  canvas.getContext('2d').drawImage(image,0,0,1200,675);
+  const a=el('a');a.download='taza-dubai-family-summer-2027.png';a.href=canvas.toDataURL('image/png');a.click();
+  put('feedback','Public chart prepared. Please include the caption.');
+ }catch{put('feedback','Chart export is unavailable here. Use the HTML table instead.')}
+ finally{URL.revokeObjectURL(src)}
+};
+if(location.hash==='#embed'){
+ document.body.classList.add('compact');
+ $('title').textContent='Dubai family calendar';
+}
+$('app').hidden=false;$('share').hidden=false;
+window.addEventListener('pageshow',e=>{if(!e.persisted)draw()});
+example(false);
+})();
+
+</script>
+</body>
+</html>

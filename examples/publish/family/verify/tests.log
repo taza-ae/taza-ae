@@ -1,0 +1,7 @@
+Chromium 161.0.8219.4 SHA256 5a6fd9aba76f431d3dd9253347da7934b729fa4fb6c3eb6421723d8daadc87ed
+PASS overlapping vs staggered leave, one adult, Sun–Thu, Saturdays, helpers, closures and keyboard toggle
+PASS 13 windows, 299 dated rows and 26 schedule totals replicated in browser
+PASS leap day, 92-day cap, validation, integer fils, private CSV and five public-only sharing formats plus static PNG
+PASS 8 viewport widths from 320 to 1440 px and Los Angeles DST transition
+PASS compact mode, Auckland, zero external requests and zero uncaught browser errors
+PASS simulated cross-origin publisher page and canonical iframe URL, locally intercepted

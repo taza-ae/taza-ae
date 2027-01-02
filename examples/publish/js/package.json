@@ -1,0 +1,16 @@
+{
+  "name": "@taza/research",
+  "version": "1.0.0",
+  "description": "Build credited, self-contained Dubai housing charts from Taza Research monthly data.",
+  "license": "MIT",
+  "author": "Taza Research <info@taza.ae> (https://taza.ae/research/)",
+  "homepage": "https://taza.ae/research/press/sources/publisher.html",
+  "repository": {"type":"git","url":"git+https://github.com/taza-ae/taza-ae.git","directory":"examples/publish/js"},
+  "bugs":"https://github.com/taza-ae/taza-ae/issues",
+  "keywords":["dubai","uae","rent","housing","data-visualization","open-data","journalism","svg"],
+  "type":"module",
+  "exports":{".":{"types":"./index.d.ts","default":"./index.js"}},
+  "files":["index.js","index.d.ts"],
+  "engines":{"node":">=20"},
+  "sideEffects":false
+}

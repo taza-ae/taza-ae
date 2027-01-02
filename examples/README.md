@@ -32,6 +32,7 @@ Dubai Land Department, [Rent Contracts via Data Dubai](https://data.dubai/en/l/4
 
 ## More tools for publishers
 
+- [Build a chart in Python, JavaScript or WordPress](https://github.com/taza-ae/taza-ae/tree/main/examples/publish) · [Compare two satellite maps](https://taza.ae/research/press/republish/compare-earth.html) · [Plan school holidays](https://taza.ae/research/press/republish/family-calendar.html)
 - [Edit four Dubai charts](charts/) with public previews, CSV files, source credits and a JSON directory.
 - [Compare 42 coastal outlines](orbit/) and export a map for a chosen year.
 - [Calculate the cost of moving](move/) with an offline calculator for Dubai tenants.

@@ -1,0 +1,21 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+[project]
+name = "taza-research"
+version = "1.0.0"
+requires-python = ">=3.9"
+license = "MIT"
+license-files = ["LICENSE"]
+authors = [{name="Taza Research",email="info@taza.ae"}]
+description = "Dubai housing indicators and credited charts for notebooks, newsrooms and reports"
+keywords = ["dubai","uae","rents","housing","open-data","journalism","svg"]
+readme = "README.md"
+[project.urls]
+Homepage = "https://taza.ae/research/press/sources/publisher.html"
+Source = "https://github.com/taza-ae/taza-ae/tree/main/examples/publish/py"
+Issues = "https://github.com/taza-ae/taza-ae/issues"
+[tool.hatch.build.targets.sdist]
+include = ["taza_research.py", "README.md", "LICENSE"]
+[tool.hatch.build.targets.wheel]
+only-include = ["taza_research.py"]

@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" id="graphic" viewBox="0 0 1200 675" width="1200" height="675" role="img" aria-labelledby="graphTitle graphDesc">
+<title id="graphTitle">Dubai, summer 2027. Five fewer camp days with separate weeks off.</title>
+<desc id="graphDesc">Both adults work Monday to Friday. Of 40 weekdays, 35 would need camp with one shared week of leave. Taking two separate weeks cuts the total to 30. At AED 150 a day for one child, that would save AED 750.</desc>
+<rect width="1200" height="675" fill="#fff"/>
+<rect width="1200" height="82" fill="#0e2a33"/>
+<g transform="translate(37 10) scale(.31)"><rect width="200" height="200" fill="#0E2A33"/><g transform="translate(28.00 25.84) scale(0.72)"><g fill="none" stroke="#E4572E" stroke-width="19" stroke-linecap="round"><path d="M68 116C58 146 28 142 25 164C23 181 45 184 45 169"/><path d="M88 126C87 152 64 160 66 179C68 192 85 189 82 178"/><path d="M132 116C142 146 172 142 175 164C177 181 155 184 155 169"/><path d="M112 126C113 152 136 160 134 179C132 192 115 189 118 178"/></g><circle cx="100" cy="80" r="56" fill="#E4572E"/><path d="M45 60Q100 40 155 60L158 80Q100 61 42 80Z" fill="#FFFFFF"/><ellipse cx="79" cy="101" rx="12" ry="12.5" fill="#FFF3E6"/><ellipse cx="121" cy="101" rx="12" ry="12.5" fill="#FFF3E6"/><rect x="71" y="98" width="16" height="7" rx="3.5" fill="#0E2A33"/><rect x="113" y="98" width="16" height="7" rx="3.5" fill="#0E2A33"/><path d="M89 120Q100 128 111 120" fill="none" stroke="#0E2A33" stroke-width="4" stroke-linecap="round"/></g></g>
+<g font-family="Arial,Helvetica,sans-serif" fill="#0e2a33">
+<text x="104" y="56" font-size="48" letter-spacing="-2.5" font-weight="bold" fill="#fff">taza.<tspan fill="#ff7146">ae</tspan></text>
+<path d="M290 17V65" stroke="#657984" stroke-width="2"/>
+<text x="316" y="52" font-size="30" font-weight="bold" fill="#fff">Taza Research</text>
+<text x="1152" y="50" text-anchor="end" fill="#c5e1df" font-size="23" font-weight="bold" letter-spacing="2">DUBAI   /   SUMMER 2027</text>
+<text x="48" y="154" font-size="49" letter-spacing="-1.3" font-weight="bold">Same leave, five fewer camp days</text>
+<text x="50" y="205" font-size="29" fill="#425e69">Two adults each take five days off during a 40-weekday school break.</text>
+<rect x="290" y="245" width="640" height="44" rx="6" fill="#deeceb"/>
+<rect x="290" y="245" width="560" height="44" rx="6" fill="#00766e"/>
+<rect x="290" y="322" width="640" height="44" rx="6" fill="#deeceb"/>
+<rect x="290" y="322" width="480" height="44" rx="6" fill="#00766e"/>
+<g font-size="29" font-weight="bold">
+<text x="50" y="278">Same week</text><text x="50" y="355">Separate weeks</text>
+<text x="1151" y="278" text-anchor="end">35 camp days</text><text x="1151" y="355" text-anchor="end">30 camp days</text>
+</g>
+<rect x="49" y="403" width="1102" height="108" rx="11" fill="#edf5f3"/>
+<text x="75" y="447" font-size="32" font-weight="bold" fill="#00675e">AED 750 less for one child</text>
+<text x="75" y="487" font-size="27">At an illustrative AED 150 a day, the bill drops from AED 5,250 to AED 4,500.</text>
+<g font-size="22.5" fill="#425e69">
+<text x="50" y="554">Assumes Monday to Friday work and camp, with no other days off or childcare.</text>
+<text x="50" y="587">3 July to 29 August. Excludes Indian, Bangladeshi and Pakistani curricula.</text>
+<path d="M50 611H1150" stroke="#c0d1d1" stroke-width="2"/>
+<text x="50" y="651" font-weight="bold">Taza Research · UAE Ministry of Education dates via WAM</text>
+<text x="1150" y="651" text-anchor="end" font-weight="bold">taza.ae/research/</text>
+</g>
+</g>
+</svg>

@@ -1,0 +1,9 @@
+*.zip
+*.log
+node_modules/
+/qa/runtime/local/
+/qa/runtime/.npm-cache/
+/qa/runtime/tmp/
+/qa/runtime/mount/*.json
+/qa/evidence/
+/SHA256SUMS
