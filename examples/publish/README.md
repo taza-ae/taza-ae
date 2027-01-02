@@ -2,6 +2,8 @@
 
 [Open the chart builder](https://taza.ae/research/press/sources/publisher.html) · [Monthly release feed](https://taza.ae/research/press/sources/indices.json) · [Taza Research (taza.ae)](https://taza.ae/research/)
 
+[Satellite graphics and data for reuse](satellite/) · [School break planner](https://taza.ae/research/press/republish/family-calendar.html)
+
 Pick the monthly measure you need. Keep a dated copy of the figure in a news story or regenerate it when you build your dashboard. Each figure includes the month, units, limitations, links to the source study and archive, provider credits and a table of values.
 
 | Use case | Start here |

@@ -6,7 +6,7 @@ Help readers interpret a Dubai housing or cost-of-living chart without leaving a
 
 ## [Try a temporary WordPress site](https://playground.wordpress.net/?blueprint-url=https%3A%2F%2Fraw.githubusercontent.com%2Ftaza-ae%2Ftaza-ae%2Fmain%2Fexamples%2Fpublish%2Fwordpress%2Fblueprint.json)
 
-This demo opens WordPress Playground in your browser. It installs the [published plugin archive](https://raw.githubusercontent.com/taza-ae/taza-ae/80ca7bedada75b47d4b6f1d8e307ed1733c1448c/examples/publish/downloads/taza-index-charts.zip) in a fresh, disposable site and creates one example page. You will see five local summaries and source links. The sample page explains how to enable hosted charts. The demo does not sign in to or change your own site. [Inspect the demo setup](blueprint.json).
+This demo opens WordPress Playground in your browser. It installs the [published plugin archive](https://raw.githubusercontent.com/taza-ae/taza-ae/74a8acd533a016fd84ecb2931f1c154ea7aff6c1/examples/publish/downloads/taza-index-charts.zip) in a fresh, disposable site and creates one example page. You will see five local summaries and source links. The sample page explains how to enable hosted charts. The demo does not sign in to or change your own site. [Inspect the demo setup](blueprint.json).
 
 ## Publish a chart
 

@@ -7,7 +7,7 @@
       "step": "installPlugin",
       "pluginData": {
         "resource": "url",
-        "url": "https://raw.githubusercontent.com/taza-ae/taza-ae/80ca7bedada75b47d4b6f1d8e307ed1733c1448c/examples/publish/downloads/taza-index-charts.zip"
+        "url": "https://raw.githubusercontent.com/taza-ae/taza-ae/74a8acd533a016fd84ecb2931f1c154ea7aff6c1/examples/publish/downloads/taza-index-charts.zip"
       },
       "options": {
         "activate": true
