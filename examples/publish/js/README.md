@@ -5,7 +5,7 @@
 Build a responsive HTML figure with a small SVG, monthly values, source credit, limitations and an archive link. No runtime dependencies, API key, tracking pixel or remote scripts. Use at build time to keep the final page independent of external requests.
 
 ```sh
-npm install https://raw.githubusercontent.com/taza-ae/taza-ae/main/examples/publish/downloads/taza-research-1.0.0.tgz
+npm install https://raw.githubusercontent.com/taza-ae/taza-ae/main/examples/publish/downloads/taza-research-1.0.1.tgz
 ```
 
 Save as `chart.mjs` and run `node chart.mjs` with Node.js 20 or newer.

@@ -96,7 +96,7 @@ export function fromData(topic, catalog, records) {
   check(typeof credit === "string" && credit.includes(source) && credit.includes(doi) &&
     typeof limitations === "string" && limitations.trim() && typeof m.coverage === "string", "incomplete credit");
   const provider = credit.split("Data · ")[1]?.split("\n")[0];
-  check(provider, "missing data provider");
+  check(provider?.trim(), "missing data provider");
   check(Array.isArray(records) && records.length >= 2 && records.length <= 2400, "record count");
   let last;
   const points = Object.freeze(Array.from(records, row => {
@@ -109,8 +109,10 @@ export function fromData(topic, catalog, records) {
     return Object.freeze({month,value});
   }));
   const latest = points[points.length-1];
-  const end = m.coverage.split(" · ")[0].split(/ to | – /).pop().replace(/^(\w{3})\w* /, "$1 ");
-  check(end === label(latest.month) || end === latest.month, "release and table months differ");
+  const span = m.coverage.split(" · ")[0].split(/ to | – /);
+  const matches = (part, month) => part === month || part.replace(/^(\w{3})\w* /, "$1 ") === label(month);
+  check(span.length === 2 && matches(span[0], points[0].month) && matches(span[1], latest.month),
+    "release and table months differ");
   const series = {topic,title:d.title,unit:d.unit,definition:d.definition,source,doi,
     edition,credit,csv,notice,limitations,points,latest,
     html: () => figure(series,d,provider),

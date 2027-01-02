@@ -1,6 +1,6 @@
 {
   "name": "@taza/research",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Build credited, self-contained Dubai housing charts from Taza Research monthly data.",
   "license": "MIT",
   "author": "Taza Research <info@taza.ae> (https://taza.ae/research/)",

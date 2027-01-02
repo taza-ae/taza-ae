@@ -162,8 +162,12 @@ def from_data(topic, catalog, records):
         _check(prev is None or month == prev + 1, "expected contiguous months")
         points.append((m, v))
         prev = month
-    end = re.split(" to | – ", meta["coverage"].split(" · ")[0])[-1]
-    _check(re.sub(r"^(\w{3})\w* ", r"\1 ", end) in (m, _label(m)), "release and table months differ")
+    span = re.split(" to | – ", meta["coverage"].split(" · ")[0])
+    bounds = (points[0][0], points[-1][0])
+    _check(len(span) == 2 and all(
+        re.sub(r"^(\w{3})\w* ", r"\1 ", part) in (month, _label(month))
+        for part, month in zip(span, bounds)
+    ), "release and table months differ")
     return Series(topic, d["title"], d["unit"], d["definition"], src, doi, edition, credit,
                   meta["csv"], meta["terms"], meta["limitations"], provider, tuple(points))
 
@@ -177,7 +181,7 @@ def load(topic, *, timeout=15):
     """Fetch the public release catalogue and one data series from taza.ae."""
     _check(topic in TOPICS, "unknown topic")
     opener = urllib.request.build_opener(_Direct())
-    opener.addheaders = [("User-Agent", "Taza-Research-Python/1.0.0 (+https://taza.ae/research/)"), ("Accept", "application/json")]
+    opener.addheaders = [("User-Agent", "Taza-Research-Python/1.0.1 (+https://taza.ae/research/)"), ("Accept", "application/json")]
 
     def get(url):
         with opener.open(url, timeout=timeout) as response:
