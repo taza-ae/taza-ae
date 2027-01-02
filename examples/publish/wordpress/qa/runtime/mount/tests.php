@@ -29,14 +29,15 @@ foreach(array('pressure','costs','affordability','yield','supply')as $series){
  foreach(array('summary','image','frame')as $mode){
   foreach(array('none','text','link')as $credit){
    $out=one($series,$mode,$credit);
-   $media=$mode!=='summary'&&$credit!=='none';
+   $media=$mode!=='summary';
    expect(taza_has($out,'<figure'),'figure');
    expect(substr_count($out,'<img ')===intval($media&&$mode==='image'),'image');
    expect(substr_count($out,'<iframe ')===intval($media&&$mode==='frame'),'frame');
    expect(substr_count($out,'<a href=')===($credit==='link'?3:0),'credit links');
    expect(substr_count($out,'referrerpolicy="no-referrer"')===intval($media),'referrer');
-   if($credit==='none')expect(local_only($out),'no credit');
+   if($credit==='none')expect(!preg_match('~<a |<small>|<script|CC BY|NOTICE.md~i',$out),'no added credit');
    else expect(taza_has($out,'Taza Research') && taza_has($out,'CC BY 4.0') && taza_has($out,'NOTICE.md'),'retains credit');
+   if ($credit==='none') expect(do_shortcode('[taza_index series="'.$series.'" mode="'.$mode.'"]')===$out,'omitting credit does not suppress media');
    $examples["$series-$mode-$credit"]=$out;
   }
  }

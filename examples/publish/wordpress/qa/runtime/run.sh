@@ -6,7 +6,7 @@ mkdir -p "$HOME" "$TMPDIR"
 run_test() {
   node_modules/.bin/wp-playground-cli run-blueprint --php="$1" --wp="$2" --mount="$PWD/mount:/qa" --blueprint="$3.json" > "$3-$2.log" 2>&1
 }
-for suite in spec directory; do
+for suite in directory spec; do
   run_test 8.3 7.2 "$suite"
   run_test 7.4 6.5.5 "$suite"
 done

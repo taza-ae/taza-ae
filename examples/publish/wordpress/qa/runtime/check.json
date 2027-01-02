@@ -1,1 +1,1 @@
-{"steps":[{"step":"runPHP","code":"<?php require '/qa/check.php';"}]}
+{"steps": [{"step": "runPHP", "code": "<?php require '/qa/check.php';"}], "features": {"networking": true}}

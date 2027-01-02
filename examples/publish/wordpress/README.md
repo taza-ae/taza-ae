@@ -10,9 +10,11 @@ This demo opens WordPress Playground in your browser. It installs the [published
 
 ## Publish a chart
 
+**Upgrading to 1.0.1?** If external charts are already enabled, existing image or frame shortcodes without a credit can now load remote media. Review those posts before upgrading. Choose `mode="summary"` to keep a caption local.
+
 1. Download [taza-index-charts.zip](https://raw.githubusercontent.com/taza-ae/taza-ae/main/examples/publish/downloads/taza-index-charts.zip). Use Plugins → Add New Plugin → Upload Plugin. Activate it. Avoid the automatically generated GitHub source archive.
 2. Add a **Shortcode** block. Paste one line below. By default, only a self-contained explanation appears.
-3. To display hosted graphics, review **Settings → Taza Index Charts**, enable external media, and choose a visible credit. Check the published page on mobile and desktop.
+3. To display hosted graphics, review **Settings → Taza Index Charts**, enable external media and decide where to show the source. Check the published page on mobile and desktop.
 4. To stop loading media, disable the setting and clear any page caches. Replace remaining shortcodes before removing the plugin.
 
 | Editorial use | Shortcode |
@@ -30,7 +32,7 @@ All five series support the same modes and credit choices. Unknown values for th
 ## Privacy and links
 
 * Defaults are `series="pressure" mode="summary" credit="none"`. The plugin loads no media and adds no links by default. No scheduled jobs or outbound WordPress HTTP requests. One site option stores the administrator’s choice.
-* The administrator must enable external charts. Editors must explicitly request `mode="image"` or `mode="frame"` and `credit="text"` or `credit="link"`. Without both choices, or in a feed, the output is a local caption. A requested credit stays visible.
+* The administrator must enable external charts. Editors choose `mode="image"` or `mode="frame"`. Since 1.0.1, leaving out the credit attribute does not suppress the graphic. If your article already credits the chart elsewhere, `[taza_index series="yield" mode="image"]` shows the image without an additional credit. Feeds omit media and retain the chosen caption.
 * Text prints plain source addresses. Link inserts the study, chart licence and underlying data notice as visible anchors. The framed document has its own links. Use image plus text for plain attribution with no generated anchors.
 * Opening a post with remote media may share the visitor's IP, time, headers and existing cookies with Taza and its delivery network under the browser's cookie rules. Media use no-referrer. Frames have no script permission. A frame may load its own chart image. The plugin has no visitor consent banner. Use local summaries where consent is required and unavailable. [Privacy policy](https://taza.ae/privacy/) · [Service terms](https://taza.ae/terms/#research-feeds)
 * For sites with a restrictive content security policy, ask the site administrator whether https://taza.ae is permitted for images or frames as applicable. The plugin makes no changes to site security policies.

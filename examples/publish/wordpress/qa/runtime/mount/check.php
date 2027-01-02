@@ -1,6 +1,6 @@
 <?php
 define( 'WP_ADMIN', true );
-define( 'WP_HTTP_BLOCK_EXTERNAL', true );
+define( 'WP_HTTP_BLOCK_EXTERNAL', false );
 define( 'DISABLE_WP_CRON', true );
 require '/wordpress/wp-load.php';
 require_once ABSPATH . 'wp-admin/includes/admin.php';

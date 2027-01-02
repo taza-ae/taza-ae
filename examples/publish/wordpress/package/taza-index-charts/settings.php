@@ -55,7 +55,7 @@ function settings_page() {
 		<p><?php esc_html_e( 'The default shortcode adds a local explanation. It loads no external resources and displays no links.', 'taza-index-charts' ); ?></p>
 		<p><code>[taza_index series="pressure"]</code></p>
 		<h2><?php esc_html_e( 'External charts', 'taza-index-charts' ); ?></h2>
-		<p><?php esc_html_e( 'With this option enabled, posts using the image or frame format with an explicit credit load a chart from taza.ae. Frames include source links. The reader’s browser sends ordinary connection information, including IP address, time and request headers, to Taza and its delivery network. Browser settings may allow existing cookies. Review your privacy obligations and clear page caches after changing this setting.', 'taza-index-charts' ); ?></p>
+		<p><?php esc_html_e( 'With this option enabled, posts using the image or frame format load a chart from taza.ae. Frames include source links. The reader’s browser sends ordinary connection information, including IP address, time and request headers, to Taza and its delivery network. Browser settings may allow existing cookies. Review your privacy obligations and clear page caches after changing this setting.', 'taza-index-charts' ); ?></p>
 		<p><a href="https://taza.ae/privacy/"><?php esc_html_e( 'Privacy policy', 'taza-index-charts' ); ?></a> · <a href="https://taza.ae/terms/#research-feeds"><?php esc_html_e( 'Service terms', 'taza-index-charts' ); ?></a></p>
 		<form method="post" action="options.php">
 			<?php settings_fields( GROUP ); ?>
@@ -66,7 +66,7 @@ function settings_page() {
 			<?php submit_button(); ?>
 		</form>
 		<h2><?php esc_html_e( 'Choose a shortcode', 'taza-index-charts' ); ?></h2>
-		<p><?php esc_html_e( 'Use a Shortcode block. Choose text for a visible plain credit or link for clickable source and licensing links. Omitting the credit shows only the local explanation. Use summary to avoid external media. In feeds, only the explanatory caption is rendered.', 'taza-index-charts' ); ?></p>
+		<p><?php esc_html_e( 'Use a Shortcode block. Choose text for a visible plain credit or link for clickable source and licensing links. The credit is optional and does not affect media. If you credit a graphic elsewhere, omit the credit attribute. Use summary to avoid external media. In feeds, only the explanatory caption is rendered.', 'taza-index-charts' ); ?></p>
 		<table class="widefat striped">
 			<thead><tr><th><?php esc_html_e( 'Series', 'taza-index-charts' ); ?></th><th><?php esc_html_e( 'Image with text credit', 'taza-index-charts' ); ?></th><th><?php esc_html_e( 'Frame with links', 'taza-index-charts' ); ?></th></tr></thead>
 			<tbody>

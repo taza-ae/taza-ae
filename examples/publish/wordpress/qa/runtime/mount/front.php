@@ -19,7 +19,7 @@ expect(WP_Filesystem(),'FS');
 expect(unzip_file('/qa/'.$taza_qa_archive,WP_PLUGIN_DIR.'/'),'unzip');
 $p='taza-index-charts/taza-index-charts.php';
 expect(file_exists(WP_PLUGIN_DIR.'/'.$p),'file');
-$plugins=get_plugins();expect(isset($plugins[$p])&&$plugins[$p]['Version']==='1.0.0','discover');
+$plugins=get_plugins();expect(isset($plugins[$p])&&$plugins[$p]['Version']==='1.0.1','discover');
 $result=activate_plugin($p);if(is_wp_error($result))expect($result,'activate');
 expect(is_plugin_active($p),'active');
 expect(('direct'===DIST)===(!empty($plugins[$p]['UpdateURI'])),'Update URI');

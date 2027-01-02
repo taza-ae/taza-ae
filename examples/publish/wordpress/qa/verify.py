@@ -32,7 +32,7 @@ for key, markup in raw.items():
  assert anchors == (refs if credit=='link' else [])
  assert all((ref in markup)==(credit!='none') for ref in refs)
  assert all(t in {'figure','figcaption','strong','br','small','a','img','iframe'} for t,a in parser.tags)
- assert bool(media)==(credit!='none' and mode!='summary')
+ assert bool(media)==(mode!='summary')
  urls.update(anchors)
  if media:
   assert len(media)==1 and media[0]['referrerpolicy']=='no-referrer' and media[0]['loading']=='lazy'

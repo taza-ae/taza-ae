@@ -2,7 +2,7 @@
 /**
  * Plugin Name: Taza Index Charts
  * Description: Add a Dubai monthly index to a post with [taza_index]. Local explanations by default and optional charts with source notes.
- * Version: 1.0.0
+ * Version: 1.0.1
  * Requires at least: 6.5
  * Requires PHP: 7.4
  * Author: Taza Research
@@ -113,7 +113,7 @@ function render( $atts = array() ) {
 	$mode   = $atts['mode'];
 	$credit = $atts['credit'];
 	$media  = '';
-	if ( 'summary' !== $mode && 'none' !== $credit && '1' === (string) get_option( SETTING, '0' ) && ! is_feed() ) {
+	if ( 'summary' !== $mode && '1' === (string) get_option( SETTING, '0' ) && ! is_feed() ) {
 		$base = 'https://taza.ae/research/desk/' . $item['slug'] . '/';
 		if ( 'image' === $mode ) {
 			/* translators: %s: series name. */
