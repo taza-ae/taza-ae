@@ -1,0 +1,41 @@
+[
+  {
+    "id": "dubai-school-break-workdays",
+    "topic": "School breaks",
+    "study": "https://taza.ae/research/studies/dubai-school-break-workdays/",
+    "chart": "https://datawrapper.dwcdn.net/wsQ6s/1/",
+    "river": "https://app.datawrapper.de/river/_/wsQ6s",
+    "flourish": "https://public.flourish.studio/visualisation/31371217/",
+    "csv": "dubai-school-break-workdays.csv",
+    "sha256": "468fa9bdc6e1ebabaa7ede7145a99df7a77ea7da5978c1e0a453dc6817c684cf",
+    "caption": "Taza Research (taza.ae) using UAE Ministry of Education via WAM",
+    "credit_html": "© 2027 <a href=\"https://taza.ae/research/studies/dubai-school-break-workdays/\">Taza Research (taza.ae)</a> · <a href=\"https://creativecommons.org/licenses/by/4.0/\">CC BY 4.0</a> for Taza’s original work. Data from <a href=\"https://www.wam.ae/en/article/byvw45d-ministry-education-sets-three-year-academic\">UAE Ministry of Education via WAM</a>.",
+    "note": "Counts precede holidays and leave. The calendar excludes private schools following Indian, Bangladeshi or Pakistani curricula. Check dates with your school."
+  },
+  {
+    "id": "dubai-solar-generation-change",
+    "topic": "Solar electricity",
+    "study": "https://taza.ae/research/studies/dubai-solar-generation-change/",
+    "chart": "https://datawrapper.dwcdn.net/goKgW/1/",
+    "river": "https://app.datawrapper.de/river/_/goKgW",
+    "flourish": "https://public.flourish.studio/visualisation/31371188/",
+    "csv": "dubai-solar-generation-change.csv",
+    "sha256": "c68e5009891b8dafb33bf2adbc9ec69af448b73bc30ca5c0e34de89b85577d63",
+    "caption": "Taza Research (taza.ae) using DEWA Integrated Report 2025, p. 128",
+    "credit_html": "© 2027 <a href=\"https://taza.ae/research/studies/dubai-solar-generation-change/\">Taza Research (taza.ae)</a> · <a href=\"https://creativecommons.org/licenses/by/4.0/\">CC BY 4.0</a> for Taza’s original work. Data from <a href=\"https://www.dewa.gov.ae/-/media/Files/Investor-Relations-Files/Integrated-report-for-the-year-2025.ashx#page=128\">DEWA Integrated Report 2025, p. 128</a>.",
+    "note": "The reported total includes solar. Compare the increases side by side. Adding them would count solar twice."
+  },
+  {
+    "id": "dubai-visitor-series-check",
+    "topic": "Overnight visitors",
+    "study": "https://taza.ae/research/studies/dubai-visitor-series-check/",
+    "chart": "https://datawrapper.dwcdn.net/FoV04/1/",
+    "river": "https://app.datawrapper.de/river/_/FoV04",
+    "flourish": "https://public.flourish.studio/visualisation/31371218/",
+    "csv": "dubai-visitor-series-check.csv",
+    "sha256": "f18d44b5d199615af1f1de625cf82e81e97c6ab1af86bbe4a1ce96583ff97684",
+    "caption": "Taza Research (taza.ae) using Dubai Department of Economy and Tourism via DET and WAM",
+    "credit_html": "© 2027 <a href=\"https://taza.ae/research/studies/dubai-visitor-series-check/\">Taza Research (taza.ae)</a> · <a href=\"https://creativecommons.org/licenses/by/4.0/\">CC BY 4.0</a> for Taza’s original work. Data from <a href=\"https://www.dubaidet.gov.ae/en/research-and-insights/tourism-performance-report-november-2025\">Dubai Department of Economy and Tourism via DET and WAM</a> · <a href=\"https://www.wam.ae/en/article/bynk1j3-dubai%E2%80%99s-tourism-industry-achieves-third-successive\">December release</a>.",
+    "note": "The two boundary rows show the effect of rounding cumulative totals. Only the middle row is the December difference."
+  }
+]

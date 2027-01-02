@@ -1,0 +1,409 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<title>Renew or move? Dubai rent overlap calculator · Taza Research</title>
+<meta name="description" content="Compare two annual rents, moving costs and the dates you pay for both homes. See how many days would use up your savings and explore Dubai's registered rent gaps.">
+<link rel="canonical" href="https://taza.ae/research/press/dubai-rents-2026/moving-cost.html">
+<meta property="og:title" content="How many days of double rent can you afford?">
+<meta property="og:description" content="Try your own lease dates and moving costs. Compare registered rents across 15 Dubai neighbourhoods.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://taza.ae/research/press/dubai-rents-2026/moving-cost.html">
+<meta property="og:image" content="https://taza.ae/research/press/dubai-rents-2026/moving-areas-en.png">
+<meta property="og:image:alt" content="Groups of Dubai flats where the annual median rent gap exceeded AED 5,000 in favour of a new lease.">
+<style>
+*{box-sizing:border-box}
+:root{--ink:#102b36;--teal:#006c66;--muted:#46616d;--paper:#f8f9f7;--grey:#d3dfe0;--orange:#b4411d;--white:#fff}
+body{margin:0;background:var(--paper);font:16px/1.5 -apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif;color:var(--ink);font-variant-numeric:tabular-nums;overflow-wrap:anywhere}
+[hidden]{display:none!important}
+a{color:var(--teal);text-underline-offset:3px;text-decoration-thickness:1px}
+a:hover{text-decoration-thickness:2px}
+.wrap{max-width:1160px;width:92%;margin-inline:auto}
+header{background:var(--ink);color:white}
+nav,footer .wrap,.actions,.between{display:flex;flex-wrap:wrap;align-items:center;gap:10px 18px}
+nav{min-height:74px;padding:12px 0}
+nav a{color:white;text-decoration:none;font-weight:600}
+nav a:hover{text-decoration:underline}
+nav .brand{display:inline-flex;align-items:center;gap:7px;font-weight:800;letter-spacing:-1.6px;font-size:32px;line-height:1}
+.brand svg{width:43px;height:43px}
+.brand b{color:#ff7045;font-weight:800}
+nav .research{padding-left:18px;border-left:1px solid #718087;margin-right:auto;font-size:18px}
+nav .atlas{font-size:14px}
+h1,h2,h3,p{margin:0}
+h1,h2,.number{font:normal clamp(40px,5.3vw,69px)/1.03 Georgia,serif;letter-spacing:-.043em;text-wrap:balance}
+h2{font-size:clamp(28px,3.3vw,42px);line-height:1.1}
+h3{font-size:18px;letter-spacing:-.03em}
+.intro{padding:clamp(26px,4.3vw,56px) 0 27px}
+.kicker{font-size:12px;font-weight:750;color:var(--teal);letter-spacing:.12em;text-transform:uppercase}
+.intro h1{margin:10px 0 15px}
+.intro p:last-child{font-size:clamp(17px,1.85vw,21px);max-width:840px;line-height:1.45;color:var(--muted)}
+.grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.08fr);background:white;border:1px solid var(--grey);border-top:3px solid var(--ink)}
+.grid>section{min-width:0;padding:clamp(18px,2.7vw,36px)}
+.output{background:#edf3f2}
+.output[data-direction="higher"]{background:#fcf2ed}
+.output[data-direction="higher"] .number,.output[data-direction="higher"] .kicker{color:var(--orange)}
+.between{justify-content:space-between}
+label{font-weight:650;font-size:15px;display:block}
+input,select,button,textarea{font:inherit;font-size:16px;color:inherit;min-width:0;border:1px solid #8ba0a6;background:white;border-radius:5px;width:100%;min-height:45px;padding:9px 11px}
+input,select{font-variant-numeric:tabular-nums;display:block;margin:6px 0 0;max-width:100%;font-weight:500}
+input[type=date]{appearance:none;padding-inline:9px}
+input::-webkit-date-and-time-value{text-align:left}
+input[type=range]{accent-color:var(--teal);border:0;padding:0;min-height:30px;cursor:pointer;background:none}
+input[aria-invalid=true]{border-color:var(--orange);box-shadow:0 0 0 1px var(--orange)}
+button{color:var(--teal);font-weight:650;cursor:pointer;border-color:var(--teal);width:auto;font-size:14px}
+button:hover,button[aria-pressed=true]{background:var(--teal);color:white}
+button:disabled{opacity:.6;cursor:not-allowed}button.link{border:none;text-decoration:underline;background:none;padding:0;min-height:34px;text-underline-offset:4px}
+button.link:hover{color:var(--ink)}
+:focus-visible{outline:3px solid #1677b3;outline-offset:4px}
+.pair{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:15px}
+.pair label{display:flex;flex-direction:column;justify-content:space-between}
+.inputs>.pair,.inputs>label,#bridge-row{margin-top:17px}
+.tip,.source,.status{color:var(--muted);font-size:14px;line-height:1.45}
+.tip{margin-top:7px}
+#problem,#badlink{color:#9a3512;font-weight:600;margin-top:14px}
+.number{display:block;color:var(--teal);font-size:clamp(35px,4.9vw,65px);font-weight:400;margin-top:8px;letter-spacing:-.055em}
+#explain{margin-top:12px;line-height:1.4;font-size:17px;min-height:3em}
+dl{margin:18px 0 12px}
+dl div{display:flex;flex-wrap:wrap;gap:0 16px;justify-content:space-between;padding:7px 0;border-top:1px solid #bdcccd}
+dd{margin:0;font-weight:700}
+.summary{border-top:1px solid var(--ink);font-weight:700}
+#daylab{margin-top:17px;display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap}
+#boundary{display:block;font-size:14px}
+.scenario{background:var(--ink);color:white;text-align:center;font-size:15px;padding:14px 18px}
+.scenario button{min-height:37px;color:white;border:1px solid #a0c9c8;background:transparent;margin:3px 1px;padding:6px 10px}
+.scenario strong{margin-right:8px}
+.scenario button:hover,.scenario button[aria-pressed=true]{background:white;color:var(--ink)}
+.standalone{padding:20px 0}
+.standalone p{margin-top:8px}
+.standalone button:first-child{color:white;background:var(--teal)}
+.standalone button:first-child:hover{background:var(--ink)}
+.status{min-height:1.45em}
+.method{border-top:1px solid var(--grey);padding:18px 0 26px}
+summary{cursor:pointer;font-weight:650;color:var(--teal);width:fit-content}
+.method p{margin-top:12px;max-width:80ch}
+.comparison{display:grid;grid-template-columns:minmax(0,.95fr) minmax(0,1fr);gap:5%;padding:34px 0;border-top:1px solid var(--ink)}
+.comparison h2{margin:8px 0 20px}
+.comparison .pair{margin-top:18px}
+.comparison p{max-width:62ch}
+.chart{background:white;padding:24px;align-self:start;border-top:3px solid var(--teal)}
+.chart h3{margin-bottom:14px}
+.track{background:#eef2f3;height:19px;border-radius:2px;overflow:hidden;margin:7px 0 15px}
+.bar{height:100%;background:#6f8791}
+#bar26{background:var(--teal)}
+.actions{gap:8px}
+.chart .actions{margin-top:15px}
+.source{border-top:1px solid var(--grey);padding:20px 0 44px}
+.source p+p{margin-top:10px}
+footer{background:var(--ink);color:white;padding:20px 0;font-size:14px}
+footer a{color:white}
+footer .wrap{justify-content:space-between}
+.love{color:#ff8860}
+@media(max-width:920px){.pair{gap:10px}.grid>section{padding:19px}.grid{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}label{font-size:14px}input[type=date]{padding-inline:6px}}
+@media(max-width:790px){.grid,.comparison{grid-template-columns:minmax(0,1fr)}.comparison{gap:20px}.intro{padding:24px 0 19px}nav{min-height:60px}.intro p:last-child{font-size:17px}.number{font-size:clamp(36px,9.8vw,55px)}.scenario strong{display:block;margin:0 0 6px}.comparison .pair{grid-template-columns:1fr}.chart{padding:19px}.pair label{font-size:14px}#explain{min-height:auto}nav{gap:12px}nav .research{padding-left:12px;font-size:16px}.tip{font-size:13px}}
+@media(max-width:490px){.wrap{width:93%}.grid>section{padding:16px}nav .brand{font-size:26px}nav .brand svg{width:34px;height:34px}nav .atlas{font-size:13px}input{padding-inline:8px}.scenario{padding-inline:10px}dt,dd{font-size:15px}.pair{gap:8px}nav .research{padding-left:10px}.actions button{flex-grow:1}}
+@media(max-width:395px){.dates{grid-template-columns:1fr}.grid>section{padding:14px}nav .brand svg{width:29px;height:29px}nav{gap:7px}nav .research{font-size:15px}.number{font-size:34px}}
+@media print{body{background:white;font-size:11pt}nav,button,.scenario,input[type=range],.status,footer,.actions{display:none!important}.grid,.comparison{display:block}.grid>section,.chart{padding:8px;break-inside:avoid}.inputs>.pair,.inputs>label{margin-top:7px}.intro{padding:8px 0}h1{font-size:25pt}.number{font-size:28pt}.standalone{padding:0}.comparison{break-before:page}.intro::before{content:"Taza Research  ·  taza.ae";font-weight:bold}.source a:first-child::after{content:" (" attr(href) ")"}input,select{min-height:0;border:0;padding:0;margin:0}.bar,.track{print-color-adjust:exact}}
+</style>
+</head>
+<body>
+<header><nav class="wrap" aria-label="Taza">
+<a class="brand" href="https://taza.ae/" aria-label="Taza home"><svg aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200"><rect width="200" height="200" fill="#102b36"/><g transform="translate(28.00 25.84) scale(0.72)"><g fill="none" stroke="#E4572E" stroke-width="19" stroke-linecap="round"><path d="M68 116C58 146 28 142 25 164C23 181 45 184 45 169"/><path d="M88 126C87 152 64 160 66 179C68 192 85 189 82 178"/><path d="M132 116C142 146 172 142 175 164C177 181 155 184 155 169"/><path d="M112 126C113 152 136 160 134 179C132 192 115 189 118 178"/></g><circle cx="100" cy="80" r="56" fill="#E4572E"/><path d="M45 60Q100 40 155 60L158 80Q100 61 42 80Z" fill="#FFFFFF"/><ellipse cx="79" cy="101" rx="12" ry="12.5" fill="#FFF3E6"/><ellipse cx="121" cy="101" rx="12" ry="12.5" fill="#FFF3E6"/><rect x="71" y="98" width="16" height="7" rx="3.5" fill="#102b36"/><rect x="113" y="98" width="16" height="7" rx="3.5" fill="#102b36"/><path d="M89 120Q100 128 111 120" fill="none" stroke="#102b36" stroke-width="4" stroke-linecap="round"/></g></svg><span>taza.<b>ae</b></span></a>
+<a class="research" href="https://taza.ae/research/">Research</a>
+<a class="atlas" href="https://taza.ae/">Dubai map ↗</a>
+</nav></header>
+<main class="wrap">
+<div class="intro">
+<p class="kicker">Dubai housing &nbsp; / &nbsp; Rent calculator</p>
+<h1>Would moving cost less than renewing?</h1>
+<p>An AED 8,000 rent cut can disappear after AED 5,000 in costs and 13 days of double rent. Compare the price of staying with the cost of a move, including any days you pay for both homes.</p>
+</div>
+<noscript><p>Turn on JavaScript for the calculator, or <a href="https://taza.ae/research/press/dubai-rents-2026/#move-cost">read the findings and download the tables</a>.</p></noscript>
+<p id="badlink" role="alert" hidden></p>
+<div id="app" hidden>
+<div class="grid">
+<section class="inputs" aria-labelledby="inputs-title">
+<div class="between"><h2 id="inputs-title" style="font:700 18px/1.2 Arial,sans-serif;letter-spacing:-.02em">Your figures in AED</h2><button type="button" class="link" id="reset">Reset example</button></div>
+<div class="pair">
+<label>Annual renewal offer<input id="renew" inputmode="numeric" value="96000" required maxlength="12" autocomplete="off"></label>
+<label>New annual rent<input id="rent" inputmode="numeric" value="88000" required maxlength="12" autocomplete="off"></label>
+</div>
+<label>One-off moving costs<input id="fees" inputmode="numeric" value="5000" required maxlength="12" aria-describedby="fees-hint" autocomplete="off"></label>
+<p class="tip" id="fees-hint">Include movers, fees and other costs you won’t get back. Leave out refundable deposits. AED 5,000 is an example.</p>
+<div class="pair dates">
+<label>Last day you owe rent here<input id="end" type="date" value="2027-03-31" min="2001-01-01" max="2098-12-31" required></label>
+<label>First day you pay at the new flat<input id="start" type="date" value="2027-03-20" min="2000-01-01" max="2099-12-31" required></label>
+</div>
+<p class="tip">Count both dates. Check your lease for notice requirements and any extra charges. Giving notice does not itself create an overlap.</p>
+<div id="bridge-row" hidden><label>Temporary housing for the entire gap<input id="bridge" inputmode="numeric" value="" maxlength="12" aria-describedby="gap-hint" autocomplete="off"></label><p class="tip" id="gap-hint">Enter the full cost, or 0 if you have somewhere to stay for free.</p></div>
+<p id="problem" role="alert" hidden></p>
+</section>
+<section id="answer" class="output" aria-labelledby="result-label">
+<div role="status" aria-live="polite" aria-atomic="true">
+<h2 class="kicker" style="font-family:inherit" id="result-label">First year</h2>
+<strong class="number" id="saving"></strong>
+<p id="explain"></p>
+</div>
+<div id="math">
+<dl>
+<div><dt>New annual rent</dt><dd id="new-rent"></dd></div>
+<div><dt>Moving costs</dt><dd id="one-off"></dd></div>
+<div><dt id="extra-name">Extra rent</dt><dd id="extra"></dd></div>
+<div id="bridge-result" hidden><dt>Temporary housing</dt><dd id="bridge-cost"></dd></div>
+<div class="summary"><dt>Total if you move</dt><dd id="total"></dd></div>
+<div><dt>Total if you stay</dt><dd id="stay"></dd></div>
+</dl></div>
+<label id="daylab" for="days">Try another start date <span id="day-value"></span></label>
+<input type="range" min="-30" max="30" value="12" id="days" step="1" aria-describedby="boundary">
+<p id="boundary"></p>
+</section>
+</div>
+<div class="scenario">
+<strong>Worked example</strong>
+<button id="preset0" type="button">No overlap</button>
+<button id="preset12" type="button">12 days</button>
+<button id="preset13" type="button">13 days</button>
+</div>
+<div class="standalone">
+<div class="actions"><button id="share" type="button">Copy scenario link</button><button id="copy" type="button">Copy calculation</button><button id="print" type="button">Print</button></div>
+<p class="tip">Calculations stay in this browser. The scenario link includes your figures and dates. Share it only with people who may see them.</p>
+<p class="status" role="status" id="feedback"></p>
+<textarea id="manual" readonly hidden aria-label="Copy calculation or link manually" rows="4"></textarea>
+</div>
+<details class="method">
+<summary>How we count overlapping days and gaps</summary>
+<p>We compare the 365 days after your current rent obligation ends. The current rent up to that date is due either way. A move adds the new flat’s rent for any earlier days, at the new annual rate divided by 365. We assume the same daily rate throughout, including any days beyond the first new lease.</p>
+<p>If there’s a gap, we subtract the new rent for those days and add what you spend on temporary housing. For example, an old lease ending on 31 March and a new one starting on 1 April have no overlap. Starting on 31 March means one day of double rent.</p>
+<p>We use whole dirhams for inputs, full precision for comparisons and rounded amounts for display. The example uses the two rents and moving budget in <a href="https://taza.ae/research/press/dubai-rents-2026/#vacancy">our year in review</a>. The dates are illustrative. This estimate excludes any expenses you have not entered. Payment schedules and cash deposits can affect what you need upfront.</p>
+</details>
+<section class="comparison" aria-labelledby="market">
+<div>
+<p class="kicker">From the Ejari register &nbsp; / &nbsp; September to November</p>
+<h2 id="market">How often did the rent gap cover a move?</h2>
+<p>Compare median annual rents for new leases and renewals in the same project and bedroom category. Choose a cost to see how many groups had a saving <strong>greater than</strong> that amount.</p>
+<div class="pair"><label for="area">Area<select id="area"></select></label><label for="cost">Cost to beat<select id="cost"></select></label></div>
+<p class="tip">This historical comparison uses preset thresholds. It is separate from your personal calculation above.</p>
+</div>
+<div class="chart">
+<div id="history" aria-live="polite" aria-atomic="true">
+<h3 id="context"></h3>
+<div class="between"><strong>2025</strong><span id="v25"></span></div><div class="track" aria-hidden="true"><div class="bar" id="bar25"></div></div>
+<div class="between"><strong>2026</strong><span id="v26"></span></div><div class="track" aria-hidden="true"><div class="bar" id="bar26"></div></div>
+<p id="fact"></p>
+</div>
+<div class="actions"><button id="market-text" type="button">Copy caption</button><button id="market-html" type="button">Copy HTML</button></div>
+<p class="status" id="copied" role="status"></p>
+<textarea id="market-manual" readonly hidden rows="5" aria-label="Copy chart caption manually"></textarea>
+</div>
+</section>
+</div>
+<div class="source">
+<p><a href="https://taza.ae/research/press/dubai-rents-2026/">Taza Research (taza.ae)</a>, using Dubai Land Department data. The study covers 790 groups in 498 projects with at least five new contracts and five renewals in each autumn. Each group counts once. Flats can differ in size, view and condition. Ejari does not tell us about moving costs, notice dates or current availability.</p>
+<p><a href="https://taza.ae/research/press/dubai-rents-2026/#methods">Study methods</a> &nbsp;·&nbsp; <a href="https://taza.ae/research/press/dubai-rents-2026/moving.csv">Full table (CSV)</a> &nbsp;·&nbsp; <a href="https://doi.org/10.5281/zenodo.25798623">Study archive</a> &nbsp;·&nbsp; <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0 for original text and charts</a>. Credit the source and label edits.</p>
+</div>
+</main>
+<footer><div class="wrap"><span>Made with <span class="love">♥</span> in Dubai</span><a href="https://github.com/taza-ae/dubai-rents-2026">Study on GitHub ↗</a><a href="https://taza.ae/research/">Explore Taza Research ↗</a></div></footer>
+<script id="data" type="application/json">{"source":"https://taza.ae/research/press/dubai-rents-2026/moving.csv","sha256":"59ad4ff4f67bb40e582bf72daabbfab35a9f1e1721f7515fa40eb1dbac17405c","rows":{"All":{"2025":{"n":790,"over":{"0":72,"1000":58,"2000":51,"2500":40,"3000":34,"4000":29,"5000":22,"6000":19,"7500":13,"8000":12,"10000":8,"12000":8,"15000":5,"20000":2}},"2026":{"n":790,"over":{"0":485,"1000":433,"2000":386,"2500":365,"3000":340,"4000":299,"5000":238,"6000":202,"7500":165,"8000":144,"10000":91,"12000":73,"15000":41,"20000":20}}},"Al Furjan":{"2025":{"n":17,"over":{"0":2,"1000":2,"2000":2,"2500":2,"3000":2,"4000":2,"5000":2,"6000":2,"7500":1,"8000":0,"10000":0,"12000":0,"15000":0,"20000":0}},"2026":{"n":17,"over":{"0":13,"1000":10,"2000":9,"2500":6,"3000":4,"4000":2,"5000":2,"6000":2,"7500":2,"8000":2,"10000":1,"12000":0,"15000":0,"20000":0}}},"Arjan":{"2025":{"n":29,"over":{"0":1,"1000":1,"2000":0,"2500":0,"3000":0,"4000":0,"5000":0,"6000":0,"7500":0,"8000":0,"10000":0,"12000":0,"15000":0,"20000":0}},"2026":{"n":29,"over":{"0":22,"1000":20,"2000":15,"2500":15,"3000":12,"4000":10,"5000":8,"6000":4,"7500":3,"8000":2,"10000":1,"12000":0,"15000":0,"20000":0}}},"Business Bay":{"2025":{"n":65,"over":{"0":14,"1000":11,"2000":10,"2500":8,"3000":4,"4000":4,"5000":4,"6000":2,"7500":2,"8000":2,"10000":1,"12000":1,"15000":0,"20000":0}},"2026":{"n":65,"over":{"0":58,"1000":57,"2000":55,"2500":55,"3000":53,"4000":48,"5000":36,"6000":30,"7500":25,"8000":23,"10000":10,"12000":6,"15000":1,"20000":0}}},"Dubai Creek Harbour":{"2025":{"n":38,"over":{"0":2,"1000":1,"2000":1,"2500":0,"3000":0,"4000":0,"5000":0,"6000":0,"7500":0,"8000":0,"10000":0,"12000":0,"15000":0,"20000":0}},"2026":{"n":38,"over":{"0":21,"1000":20,"2000":20,"2500":16,"3000":15,"4000":14,"5000":7,"6000":6,"7500":5,"8000":3,"10000":3,"12000":3,"15000":3,"20000":0}}},"Dubai Hills Estate":{"2025":{"n":22,"over":{"0":2,"1000":2,"2000":1,"2500":1,"3000":1,"4000":0,"5000":0,"6000":0,"7500":0,"8000":0,"10000":0,"12000":0,"15000":0,"20000":0}},"2026":{"n":22,"over":{"0":18,"1000":18,"2000":16,"2500":16,"3000":15,"4000":14,"5000":12,"6000":11,"7500":9,"8000":8,"10000":6,"12000":6,"15000":2,"20000":2}}},"Dubai Marina":{"2025":{"n":53,"over":{"0":5,"1000":5,"2000":5,"2500":4,"3000":3,"4000":2,"5000":1,"6000":1,"7500":1,"8000":1,"10000":0,"12000":0,"15000":0,"20000":0}},"2026":{"n":53,"over":{"0":45,"1000":44,"2000":44,"2500":44,"3000":44,"4000":43,"5000":41,"6000":36,"7500":30,"8000":26,"10000":17,"12000":17,"15000":10,"20000":4}}},"Dubai Silicon Oasis":{"2025":{"n":37,"over":{"0":0,"1000":0,"2000":0,"2500":0,"3000":0,"4000":0,"5000":0,"6000":0,"7500":0,"8000":0,"10000":0,"12000":0,"15000":0,"20000":0}},"2026":{"n":37,"over":{"0":6,"1000":3,"2000":3,"2500":3,"3000":2,"4000":0,"5000":0,"6000":0,"7500":0,"8000":0,"10000":0,"12000":0,"15000":0,"20000":0}}},"Dubai Sports City":{"2025":{"n":58,"over":{"0":1,"1000":1,"2000":1,"2500":1,"3000":1,"4000":1,"5000":1,"6000":1,"7500":0,"8000":0,"10000":0,"12000":0,"15000":0,"20000":0}},"2026":{"n":58,"over":{"0":25,"1000":17,"2000":12,"2500":10,"3000":8,"4000":6,"5000":2,"6000":1,"7500":1,"8000":1,"10000":0,"12000":0,"15000":0,"20000":0}}},"Jumeirah Lakes Towers":{"2025":{"n":44,"over":{"0":4,"1000":4,"2000":4,"2500":2,"3000":2,"4000":2,"5000":2,"6000":2,"7500":2,"8000":2,"10000":2,"12000":2,"15000":1,"20000":0}},"2026":{"n":44,"over":{"0":35,"1000":33,"2000":30,"2500":30,"3000":28,"4000":26,"5000":20,"6000":16,"7500":11,"8000":10,"10000":6,"12000":3,"15000":1,"20000":1}}},"Jumeirah Village Circle":{"2025":{"n":88,"over":{"0":10,"1000":6,"2000":5,"2500":5,"3000":5,"4000":3,"5000":0,"6000":0,"7500":0,"8000":0,"10000":0,"12000":0,"15000":0,"20000":0}},"2026":{"n":88,"over":{"0":57,"1000":50,"2000":37,"2500":36,"3000":31,"4000":24,"5000":20,"6000":15,"7500":11,"8000":9,"10000":1,"12000":1,"15000":1,"20000":0}}},"Meydan One":{"2025":{"n":35,"over":{"0":0,"1000":0,"2000":0,"2500":0,"3000":0,"4000":0,"5000":0,"6000":0,"7500":0,"8000":0,"10000":0,"12000":0,"15000":0,"20000":0}},"2026":{"n":35,"over":{"0":17,"1000":11,"2000":8,"2500":6,"3000":6,"4000":1,"5000":1,"6000":1,"7500":1,"8000":1,"10000":0,"12000":0,"15000":0,"20000":0}}},"Palm Jumeirah":{"2025":{"n":15,"over":{"0":2,"1000":2,"2000":2,"2500":1,"3000":1,"4000":1,"5000":1,"6000":1,"7500":1,"8000":1,"10000":1,"12000":1,"15000":1,"20000":0}},"2026":{"n":15,"over":{"0":8,"1000":8,"2000":8,"2500":6,"3000":6,"4000":6,"5000":5,"6000":5,"7500":5,"8000":5,"10000":3,"12000":3,"15000":3,"20000":2}}},"Production City":{"2025":{"n":19,"over":{"0":0,"1000":0,"2000":0,"2500":0,"3000":0,"4000":0,"5000":0,"6000":0,"7500":0,"8000":0,"10000":0,"12000":0,"15000":0,"20000":0}},"2026":{"n":19,"over":{"0":7,"1000":4,"2000":4,"2500":4,"3000":4,"4000":3,"5000":2,"6000":1,"7500":1,"8000":1,"10000":1,"12000":1,"15000":1,"20000":0}}},"Sobha Hartland":{"2025":{"n":15,"over":{"0":3,"1000":3,"2000":3,"2500":2,"3000":2,"4000":2,"5000":2,"6000":2,"7500":1,"8000":1,"10000":0,"12000":0,"15000":0,"20000":0}},"2026":{"n":15,"over":{"0":13,"1000":12,"2000":11,"2500":10,"3000":9,"4000":7,"5000":5,"6000":5,"7500":4,"8000":2,"10000":2,"12000":2,"15000":2,"20000":0}}},"Town Square":{"2025":{"n":15,"over":{"0":0,"1000":0,"2000":0,"2500":0,"3000":0,"4000":0,"5000":0,"6000":0,"7500":0,"8000":0,"10000":0,"12000":0,"15000":0,"20000":0}},"2026":{"n":15,"over":{"0":5,"1000":4,"2000":4,"2500":2,"3000":1,"4000":1,"5000":0,"6000":0,"7500":0,"8000":0,"10000":0,"12000":0,"15000":0,"20000":0}}}}}</script>
+<script>
+(() => {
+'use strict'
+const base='https://taza.ae/research/press/dubai-rents-2026/', self=base+'moving-cost.html'
+const D=86400000, int=new Intl.NumberFormat('en-GB',{maximumFractionDigits:0}), frac=new Intl.NumberFormat('en-GB',{minimumFractionDigits:2,maximumFractionDigits:2})
+const fields=['renew','rent','fees','end','start','bridge']
+const sample={renew:'96000',rent:'88000',fees:'5000',end:'2027-03-31',start:'2027-03-20',bridge:''}
+const iso=d=>new Date(d*D).toISOString().slice(0,10)
+function day(t){
+  if(!/^\d{4}-\d\d-\d\d$/.test(t))return NaN
+  const v=Date.parse(t+'T00:00:00Z')/D
+  return Number.isInteger(v)&&iso(v)===t?v:NaN
+}
+function amount(t,low=0){
+  const s=String(t).trim()
+  if(!/^(?:\d{1,8}|\d{1,3}(?:,\d{3}){1,2})$/.test(s))return NaN
+  const n=Number(s.replaceAll(',',''))
+  return n>=low&&n<=20000000?n:NaN
+}
+function calculate(x){
+  const end=day(x.end), start=day(x.start), span=end+1-start
+  const validEnd=end>=day('2001-01-01')&&end<=day('2098-12-31')
+  const validStart=start>=day('2000-01-01')&&start<=day('2099-12-31')
+  const okDates=validEnd&&validStart&&Math.abs(span)<365
+  const renew=amount(x.renew,1), rent=amount(x.rent,1), fees=amount(x.fees), bridge=okDates&&span<0?amount(x.bridge):0
+  const errors={}
+  if(!renew)errors.renew='Enter the annual renewal offer in whole dirhams from 1 to 20,000,000.'
+  if(!rent)errors.rent='Enter the new annual rent in whole dirhams from 1 to 20,000,000.'
+  if(!Number.isFinite(fees))errors.fees='Enter moving costs in whole dirhams from 0 to 20,000,000.'
+  if(!validEnd)errors.end='Choose a valid last rental day from 2001 to 2098.'
+  if(!validStart)errors.start='Choose a valid first rental day from 2000 to 2099.'
+  else if(validEnd&&!okDates)errors.start='Use an overlap or housing gap of up to 364 days.'
+  if(!Number.isFinite(bridge))errors.bridge='Enter the total cost of temporary housing in whole dirhams from 0 to 20,000,000.'
+  const result={renew,rent,fees,end,start,span,bridge,okDates,errors}
+  if(Object.keys(errors).length)return result
+  // All comparisons use integer multiples of 1/365 AED, including exact ties.
+  const budget=(renew-rent-fees)*365
+  const net=budget-span*rent-bridge*365
+  const limit=budget>0?Math.floor((budget-1)/rent):-1
+  return {...result,budget,net,limit,total:renew*365-net}
+}
+const money=n=>Math.abs(n)>0&&Math.abs(n)<.005?'under AED 0.01':'AED '+(Math.abs(n)>0&&Math.abs(n)<1?frac.format(Math.abs(n)):int.format(Math.abs(n)))
+const days=n=>Math.abs(n)+(Math.abs(n)===1?' day':' days')
+const spanLabel=n=>n>0?days(n)+' of overlap':n<0?days(n)+' between leases':'No overlap or gap'
+function message(m){
+  if(m.net===0)return 'The two options cost the same over this period.'
+  return 'Moving costs '+money(m.net/365)+(m.net>0?' less':' more')+' than renewing over this period.'
+}
+function threshold(m){
+  if(m.limit<0)return m.budget===0?'The move breaks even with no overlap. One extra day makes it more expensive.':'Even with no overlap, moving costs more than staying.'
+  if(m.limit===0)return 'With no overlap you save '+money(m.budget/365)+'. One day would use up the saving.'
+  if(m.limit>=364)return 'Moving still costs less with 364 days of overlap, the largest example supported.'
+  const next=m.limit+1, diff=m.budget-next*m.rent
+  return 'You could pay for both homes for up to '+days(m.limit)+' and still save. At '+days(next)+', '+(diff===0?'the two costs match.':'moving costs '+money(diff/365)+' more.')
+}
+const $=id=>document.getElementById(id)
+const show=(id,value)=>{$(id).textContent=value}
+const data=JSON.parse($('data').textContent)
+const names=Object.keys(data.rows), costs=Object.keys(data.rows.All['2026'].over)
+const labelArea=key=>key==='All'?'All 790 groups':key
+for(const k of names)$('area').add(new Option(labelArea(k),k))
+for(const k of costs)$('cost').add(new Option(money(Number(k)),k))
+const values=()=>Object.fromEntries(fields.map(k=>[k,$(k).value]))
+function fill(v){
+  for(const k of fields)$(k).value=v[k]||''
+}
+let historyCaption='',state=null
+function clearFeedback(){
+  $('manual').hidden=true
+  show('feedback','')
+}
+function render(){
+  clearFeedback()
+  const x=values(), m=calculate(x)
+  state=m
+  const issue=Object.keys(m.errors)[0], gap=m.okDates&&m.span<0
+  $('bridge-row').hidden=!gap
+  $('bridge').required=gap
+  if(gap)show('gap-hint','You have '+days(m.span)+' between leases. Enter the full cost, or 0 if you can stay for free.')
+  for(const k of fields){
+    $(k).setAttribute('aria-invalid',m.errors[k]?'true':'false')
+    if(m.errors[k])$(k).setAttribute('aria-errormessage','problem')
+    else $(k).removeAttribute('aria-errormessage')
+  }
+  $('problem').hidden=!issue
+  show('problem',Object.values(m.errors).join(' '))
+  for(const id of ['share','copy','print'])$(id).disabled=!!issue
+  for(const d of [0,12,13])$('preset'+d).setAttribute('aria-pressed',String(m.span===d&&m.renew===96000&&m.rent===88000&&m.fees===5000&&m.end===day(sample.end)))
+  $('math').hidden=!!issue
+  $('days').disabled=!m.okDates
+  $('daylab').hidden=$('days').hidden=!m.okDates
+  if(m.okDates){
+    const bound=$('days').matches(':active')?Number($('days').max):Math.abs(m.span)>30?364:30
+    $('days').min=String(-bound)
+    $('days').max=String(bound)
+    $('days').value=String(m.span)
+    $('days').setAttribute('aria-valuetext',spanLabel(m.span))
+    show('day-value',spanLabel(m.span))
+  }
+  if(issue){
+    $('answer').dataset.direction=''
+    show('result-label','Check your figures')
+    show('saving','—')
+    show('explain',m.errors[issue])
+    show('boundary',m.okDates?'Move left for a gap, right for an overlap.':'')
+    return
+  }
+  $('answer').dataset.direction=m.net<0?'higher':m.net>0?'lower':'even'
+  show('result-label',m.net>0?'First year saving if you move':m.net<0?'Extra cost if you move':'Equal cost over the first year')
+  show('saving',money(m.net/365))
+  show('explain',gap?'The gap reduces rent by '+money(m.rent*m.span/365)+' before temporary housing costs.':threshold(m))
+  show('new-rent',money(m.rent));show('one-off',money(m.fees))
+  show('extra-name',gap?'Rent avoided during gap':'Extra rent for '+days(m.span))
+  show('extra',(gap?'− ':'')+money(m.rent*m.span/365))
+  $('bridge-result').hidden=!gap
+  show('bridge-cost',money(m.bridge))
+  show('total',money(m.total/365));show('stay',money(m.renew))
+  show('boundary','Each extra day at the new rent costs AED '+frac.format(m.rent/365)+'. Move left for a gap, right for an overlap.')
+}
+function district(){
+  const key=$('area').value, amount=$('cost').value
+  const name=key==='All'?'Dubai':key
+  const record=data.rows[key], groups=record[2026].n
+  const before=record[2025].over[amount],after=record[2026].over[amount]
+  show('context',name+' · '+(amount==='0'?'Any saving':'Over '+money(+amount)))
+  for(const year of [25,26]){
+    const n=record[2000+year].over[amount]
+    const pct=100*n/groups
+    show('v'+year,n+' of '+groups+' groups · '+pct.toFixed(1)+'%')
+    $('bar'+year).style.width=pct+'%'
+  }
+  let sentence='In '+name+', the median annual rent on a new lease was more than '+money(+amount)+' below the renewal median in '+after+' of '+groups+' matched groups in September to November 2026, compared with '+before+' of '+groups+' a year earlier.'
+  if(amount==='0')sentence=sentence.replace('more than AED 0 below','below')
+  show('fact',sentence)
+  historyCaption=sentence+' Groups match flats by project and bedroom count. The comparison uses different homes.'
+  show('copied','')
+  $('market-manual').hidden=true
+  clearFeedback()
+}
+function link(){
+  const m=state
+  const out={renew:m.renew,rent:m.rent,fees:m.fees,end:iso(m.end),start:iso(m.start)}
+  if(m.span<0)out.bridge=m.bridge
+  out.area=$('area').value
+  out.cost=$('cost').value
+  return self+'#'+new URLSearchParams(out)
+}
+function restore(){
+  const params=new URLSearchParams(location.hash.slice(1))
+  let x={...sample}, area='All', cost='5000'
+  const required=fields.slice(0,5), keys=Object.keys(x).concat('area','cost')
+  let bad=false
+  if(location.hash.length>1){
+    bad=location.hash.length>350||[...params.keys()].some(k=>!keys.includes(k)||params.getAll(k).length!==1)||!required.every(k=>params.has(k))
+    if(!bad){
+      const y=Object.fromEntries(params)
+      const invalid=Object.keys(calculate(y).errors).length
+      if(invalid||!names.includes(y.area)||!costs.includes(y.cost))bad=true
+      else {x={...x,...y};area=y.area;cost=y.cost}
+    }
+  }
+  $('badlink').hidden=!bad
+  show('badlink',bad?'The saved scenario is incomplete or invalid. The example figures are shown instead.':'')
+  $('area').value=area;$('cost').value=cost
+  fill(x);render();district()
+}
+function edit(){
+  $('badlink').hidden=true
+  if(location.hash)try{history.replaceState(null,'',location.pathname+location.search)}catch(_){}
+}
+async function copy(value,market=false){
+  const field=$(market?'market-manual':'manual'),msg=market?'copied':'feedback'
+  field.hidden=true
+  try {await navigator.clipboard.writeText(value);show(msg,'Copied to clipboard.')}
+  catch(_){field.value=value;field.hidden=false;field.focus();field.select();show(msg,'Copy the selected text.')}
+}
+function text(){
+  const m=state
+  return 'Dubai lease comparison\nRenewal offer '+money(m.renew)+'. New annual rent '+money(m.rent)+'. Moving costs '+money(m.fees)+'. Last day charged here '+iso(m.end)+'. First day charged at the new flat '+iso(m.start)+'. '+spanLabel(m.span)+'. '+(m.span<0?'Temporary housing '+money(m.bridge)+'. ':'')+'Total if moving '+money(m.total/365)+'. '+message(m)+' The model uses 365 days after the current lease plus any earlier days paid on the new lease.\nTaza Research (taza.ae) · '+link()
+}
+for(const key of fields)$(key).addEventListener('input',()=>{edit();render()})
+$('days').addEventListener('input',()=>{
+  edit();$('start').value=iso(day($('end').value)+1-Number($('days').value));render()
+})
+for(const key of ['area','cost'])$(key).addEventListener('change',()=>{edit();district()})
+for(const d of [0,12,13])$('preset'+d).addEventListener('click',()=>{
+  edit();fill({...sample,start:iso(day(sample.end)+1-d)});render()
+})
+$('reset').addEventListener('click',()=>{edit();fill(sample);render()})
+$('share').addEventListener('click',()=>copy(link()))
+$('copy').addEventListener('click',()=>copy(text()))
+$('print').addEventListener('click',()=>window.print())
+const license='https://creativecommons.org/licenses/by/4.0/'
+$('market-text').addEventListener('click',()=>copy(historyCaption+'\nTaza Research (taza.ae), using Dubai Land Department data. '+base+'#move-cost\nCC BY 4.0 · '+license,true))
+$('market-html').addEventListener('click',()=>copy('<p>'+historyCaption.replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;')+' <a href="'+base+'#move-cost">Taza Research (taza.ae)</a>, using Dubai Land Department data. <a href="'+license+'">CC BY 4.0</a>.</p>',true))
+window.addEventListener('hashchange',restore)
+restore()
+$('app').hidden=false
+})()
+</script>
+</body>
+</html>

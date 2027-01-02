@@ -29,3 +29,12 @@ The [rental pressure tracker](rent-tracker.md) is a standalone web page comparin
 [© 2027 Taza Research (taza.ae)](https://taza.ae/research/studies/dubai-rent-by-floor-area/). Original graphics and text under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Indicate edits. Example code under [MIT](LICENSE). Branding and trademarks remain with their owners.
 
 Dubai Land Department, [Rent Contracts via Data Dubai](https://data.dubai/en/l/468586). The Dubai Open Data Licence applies to data and adaptations. Keep the [provider credits and modifications](https://github.com/taza-ae/dubai-rent-by-floor-area/blob/main/SOURCES.md) and [data terms](https://github.com/taza-ae/dubai-rent-by-floor-area/blob/main/LICENSE.md) with any copy. [Method](https://github.com/taza-ae/dubai-rent-by-floor-area/blob/main/METHOD.md) · [Edition 1.0.0](https://doi.org/10.5281/zenodo.25896081). The rental pressure tracker uses a separate series and includes its own provider notice.
+
+## More tools for publishers
+
+- [Edit three Dubai charts](charts/) with public previews, CSV files, source credits and a JSON directory.
+- [Compare 42 coastal outlines](orbit/) and export a map for a chosen year.
+- [Calculate the cost of moving](move/) with an offline calculator for Dubai tenants.
+- [Embed five monthly indicators](embed/) or adapt a CodePen starter.
+
+The MIT licence covers the example code. Each study identifies its sources and the terms for its data and editorial graphics.
