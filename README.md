@@ -19,6 +19,12 @@ Nobody knows Dubai property better. Since 2019: thousands of clients, 2,000+ apa
 
 **[Open the map](https://taza.ae/?utm_source=github&utm_medium=referral&utm_campaign=taza-ae&utm_content=readme)** · [Open data](https://taza.ae/open-data/?utm_source=github&utm_medium=referral&utm_campaign=taza-ae&utm_content=readme) · [How we count](https://taza.ae/research/?utm_source=github&utm_medium=referral&utm_campaign=taza-ae&utm_content=readme) · [Hugging Face](https://huggingface.co/taza-ae) · [Kaggle](https://www.kaggle.com/tazaae)
 
+## [Dubai in 15 interactive studies](https://taza.ae/research/studies/?q=fieldbook)
+
+How many [one-bedroom leases](https://taza.ae/research/studies/dubai-rent-by-floor-area/) meet both a rent ceiling and a minimum floor area? Which [Metro to bus connections](https://taza.ae/research/studies/dubai-metro-bus-connections/) fit a 20-minute transfer? Change the assumptions, download the underlying tables or copy a chart with its sources.
+
+[Tables on Kaggle](https://www.kaggle.com/tazaae/datasets) · [Datasets on Hugging Face](https://huggingface.co/taza-ae/datasets) · [Citations and archived versions](https://taza.ae/research/press/archive/)
+
 ## [Dubai charts for editors](https://taza.ae/research/press/republish/)
 
 Download a chart with the finding, caveats, source credits and version DOI. Paste a fixed figure into an article or use an iframe to follow future updates.
@@ -286,10 +292,11 @@ The main rules, with their thresholds, are on [How we count](https://taza.ae/res
 
 ## How to credit
 
-> Source: Taza (https://taza.ae), name of the dataset
+For a chart or finding, use the **Copy credit** button on the study page. It includes the full address when pasted as plain text. For example,
 
-When you reuse a table in an article or product, please include this line and link. Where a table is built on official records, its
-README also names the publisher of the records.
+> Taza Research ([taza.ae](https://taza.ae/)), 2027. [Dubai’s built footprint in three dimensions](https://taza.ae/research/studies/dubai-building-volume/). [Version 1.0.0 on Zenodo](https://doi.org/10.5281/zenodo.25896884).
+
+For a dataset, name the dataset and link to [Taza (taza.ae)](https://taza.ae/). Keep the original providers, dates and licence terms from its README. Describe any changes you make.
 
 ## Corrections and contact
 
